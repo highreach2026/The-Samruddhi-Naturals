@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF8F0"/>
+      <stop offset="100%" stop-color="#EFE7D5"/>
+    </linearGradient>
+    <linearGradient id="gheeFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8D86B"/>
+      <stop offset="100%" stop-color="#DF9E23"/>
+    </linearGradient>
+    <linearGradient id="honeyFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E49622"/>
+      <stop offset="100%" stop-color="#A65514"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <path d="M165 535 L165 270 A235 235 0 0 1 635 270 L635 535 Z" fill="#E8DEC7" opacity="0.55"/>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="482" rx="220" ry="20" fill="#C9BFA9" opacity="0.5"/>
+  <!-- Left jar: Golden Ghee -->
+  <g transform="translate(215, 220)">
+    <rect x="34" y="0" width="122" height="28" rx="8" fill="#2A491D"/>
+    <rect x="44" y="28" width="102" height="16" fill="#E8DFCE" stroke="#2A491D" stroke-width="2"/>
+    <rect x="18" y="44" width="154" height="214" rx="28" fill="#FFFFFF" fill-opacity="0.6" stroke="#2A491D" stroke-width="2.5"/>
+    <rect x="26" y="76" width="138" height="174" rx="22" fill="url(#gheeFill)"/>
+    <ellipse cx="95" cy="78" rx="69" ry="9" fill="#FCE89D"/>
+    <path d="M40 94 L40 226" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+    <rect x="46" y="132" width="98" height="64" rx="5" fill="#FAF7F0" stroke="#DDD2BD" stroke-width="1.5"/>
+    <circle cx="95" cy="164" r="14" fill="#F0B93A" opacity="0.85"/>
+  </g>
+  <!-- Right jar: Raw Honey with wooden dipper -->
+  <g transform="translate(425, 248)">
+    <!-- Honey dipper handle -->
+    <line x1="115" y1="20" x2="178" y2="-65" stroke="#B68352" stroke-width="8" stroke-linecap="round"/>
+    <g transform="translate(106, 15) rotate(36)">
+      <ellipse cx="0" cy="0" rx="18" ry="12" fill="#C99665" stroke="#8A5E34" stroke-width="2"/>
+      <line x1="-16" y1="-4" x2="16" y2="-4" stroke="#8A5E34" stroke-width="2"/>
+      <line x1="-16" y1="4" x2="16" y2="4" stroke="#8A5E34" stroke-width="2"/>
+    </g>
+    <rect x="26" y="16" width="112" height="22" rx="6" fill="#B68352"/>
+    <rect x="12" y="38" width="140" height="190" rx="26" fill="#FFFFFF" fill-opacity="0.58" stroke="#2A491D" stroke-width="2.5"/>
+    <rect x="20" y="64" width="124" height="156" rx="20" fill="url(#honeyFill)"/>
+    <path d="M34 82 L34 202" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <!-- Natural Jaggery & Palm Jaggery blocks in foreground -->
+  <g transform="translate(340, 422)">
+    <rect x="0" y="12" width="66" height="46" rx="10" fill="#B56E2C" stroke="#784214" stroke-width="2"/>
+    <rect x="10" y="20" width="22" height="10" rx="4" fill="#CE8743" opacity="0.55"/>
+    <rect x="52" y="24" width="54" height="36" rx="8" fill="#8C4820" stroke="#5A2B10" stroke-width="2"/>
+  </g>
+</svg>

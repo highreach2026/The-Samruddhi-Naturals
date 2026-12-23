@@ -4,25 +4,19 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Products || The Samruddhi Naturals || The Samruddhi Naturals HTML 5 Template </title>
+    <title>Shop Our Collection | The Samruddhi Naturals</title>
     <!-- favicons Icons -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicons/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicons/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicons/favicon-16x16.png" />
     <link rel="manifest" href="assets/images/favicons/site.webmanifest" />
-    <meta name="description" content="The Samruddhi Naturals HTML 5 Template " />
+    <meta name="description" content="Explore all 10 natural product categories and 44 everyday essentials from The Samruddhi Naturals — wood-pressed oils, grains, millets, pulses, spices, ghee, honey, jaggery, pickles and clay kitchenware." />
 
     <!-- fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/vendors/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="assets/vendors/animate/animate.min.css" />
@@ -49,6 +43,7 @@
     <!-- template styles -->
     <link rel="stylesheet" href="assets/css/samruddhi-naturals.css" />
     <link rel="stylesheet" href="assets/css/samruddhi-naturals-responsive.css" />
+    <link rel="stylesheet" href="assets/css/samruddhi-editorial.css" />
 </head>
 
 <body class="custom-cursor">
@@ -56,15 +51,9 @@
     <div class="custom-cursor__cursor"></div>
     <div class="custom-cursor__cursor-two"></div>
 
-
-
-
-
     <div class="preloader">
         <div class="preloader__image"></div>
     </div>
-    <!-- /.preloader -->
-
 
     <div class="page-wrapper">
         <header class="main-header">
@@ -77,12 +66,12 @@
                         <div class="main-header__top">
                             <div class="main-header__top-inner">
                                 <div class="main-header__top-left">
-                                    <p class="main-header__top-left-text">Welcome to our Organic Store The Samruddhi Naturals!</p>
+                                    <p class="main-header__top-left-text">Rooted in Nature. Made for Everyday Living.</p>
                                     <div class="main-header__social">
-                                        <a href="#"><i class="fab fa-twitter"></i></a>
-                                        <a href="#"><i class="fab fa-facebook"></i></a>
-                                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                        <a href="#"><i class="fab fa-instagram"></i></a>
+                                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                     </div>
                                 </div>
                                 <div class="main-header__top-right">
@@ -114,7 +103,7 @@
                                 <div class="main-menu__wrapper">
                                     <div class="main-menu__wrapper-inner">
                                         <div class="main-menu__main-menu-box">
-                                            <a href="#" class="mobile-nav__toggler"><i class="fa fa-bars"></i></a>
+                                            <a href="#" class="mobile-nav__toggler" aria-label="Toggle Menu"><i class="fa fa-bars"></i></a>
                                             <ul class="main-menu__list">
                                                 <li>
                                                     <a href="index.html">Home</a>
@@ -125,7 +114,7 @@
                                                 <li>
                                                     <a href="services.html">Services</a>
                                                 </li>
-                                                <li class="dropdown">
+                                                <li class="dropdown current">
                                                     <a href="#">Shop</a>
                                                     <ul class="sub-menu">
                                                         <li><a href="products.html">Products</a></li>
@@ -140,17 +129,14 @@
                                             <div class="main-menu__search-cart-btn">
                                                 <div class="main-menu__search-cart-box">
                                                     <div class="main-menu__search-box">
-                                                        <a href="#" class="main-menu__search search-toggler "><i
-                                                                class="icon-magnifying-glass"></i> Search here</a>
+                                                        <a href="#" class="main-menu__search search-toggler"><i class="icon-magnifying-glass"></i> Search here</a>
                                                     </div>
                                                     <div class="main-menu__cart-box">
-                                                        <a href="cart.html"
-                                                            class="main-menu__cart icon-shopping-cart"></a>
+                                                        <a href="cart.html" class="main-menu__cart icon-shopping-cart" aria-label="View Cart"></a>
                                                     </div>
                                                 </div>
                                                 <div class="main-menu__btn-box">
-                                                    <a href="products.html" class="thm-btn main-menu__btn">Shop
-                                                        now</a>
+                                                    <a href="products.html" class="thm-btn main-menu__btn">Shop now</a>
                                                 </div>
                                             </div>
                                         </div>
@@ -164,18 +150,13 @@
         </header>
 
         <div class="stricky-header stricked-menu main-menu">
-            <div class="sticky-header__content"></div><!-- /.sticky-header__content -->
-        </div><!-- /.stricky-header -->
-
-
-
+            <div class="sticky-header__content"></div>
+        </div>
 
         <!--Page Header Start-->
         <section class="page-header">
-            <div class="page-header-bg" style="background-image: url(assets/images/backgrounds/page-header-bg.jpg)">
-            </div>
-            <div class="page-header__ripped-paper"
-                style="background-image: url(assets/images/shapes/page-header-ripped-paper.png);"></div>
+            <div class="page-header-bg" style="background-image: url(assets/images/backgrounds/page-header-bg.jpg)"></div>
+            <div class="page-header__ripped-paper" style="background-image: url(assets/images/shapes/page-header-ripped-paper.png);"></div>
             <div class="container">
                 <div class="page-header__inner">
                     <ul class="thm-breadcrumb list-unstyled">
@@ -183,434 +164,93 @@
                         <li><span>/</span></li>
                         <li>Shop</li>
                     </ul>
-                    <h2>Products</h2>
+                    <h2>Our Collection</h2>
                 </div>
             </div>
         </section>
         <!--Page Header End-->
 
-        <!--Product Start-->
+        <!--Product Shop Start-->
         <section class="product">
             <div class="container">
                 <div class="row">
-                    <div class="col-xl-3 col-lg-3">
+                    <!-- Sidebar -->
+                    <div class="col-xl-3 col-lg-4">
                         <div class="product__sidebar">
                             <div class="shop-search product__sidebar-single">
                                 <form action="#">
-                                    <input type="text" placeholder="Search">
+                                    <input type="text" id="sn-shop-search" placeholder="Search oils, rice, spices, ghee...">
                                 </form>
                             </div>
-                            <div class="product__price-ranger product__sidebar-single">
-                                <h3 class="product__sidebar-title">Price</h3>
-                                <div class="price-ranger">
-                                    <div id="slider-range"></div>
-                                    <div class="ranger-min-max-block">
-                                        <div class="ranger-min-max-block-box">
-                                            <input type="text" readonly class="min">
-                                            <span>-</span>
-                                            <input type="text" readonly class="max">
-                                        </div>
-                                        <div class="product__price-ranger-filter">
-                                            <input type="submit" value="Filter">
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+
                             <div class="shop-category product__sidebar-single">
                                 <h3 class="product__sidebar-title">Categories</h3>
-                                <ul class="list-unstyled">
-                                    <li><a href="#">Bread & Bakery <span>(9)</span></a></li>
-                                    <li class="active"><a href="#">Dairy Milk <span>(8)</span></a></li>
-                                    <li><a href="#">Fresh Meat <span>(10)</span></a></li>
-                                    <li><a href="#">Tea & Coffee <span>(16)</span></a></li>
-                                    <li><a href="#">Organic Food <span>(4)</span></a></li>
-                                    <li><a href="#">Fresh Vegetables <span>(3)</span></a></li>
-                                    <li><a href="#">Fresh Fruits <span>(10)</span></a></li>
+                                <ul class="list-unstyled" id="sn-category-list">
+                                    <!-- Populated dynamically by assets/js/shop.js -->
                                 </ul>
                             </div>
+
+                            <div class="product__price-ranger product__sidebar-single">
+                                <h3 class="product__sidebar-title">Filter by Price (&#8377;)</h3>
+                                <div class="sn-shop-price-inputs">
+                                    <input type="number" id="sn-price-min" value="80" min="0" max="2000" aria-label="Minimum price">
+                                    <span>&ndash;</span>
+                                    <input type="number" id="sn-price-max" value="1850" min="0" max="2500" aria-label="Maximum price">
+                                </div>
+                                <div class="sn-shop-filter-actions">
+                                    <button type="button" id="sn-price-apply" class="sn-shop-filter-btn">Filter</button>
+                                    <button type="button" id="sn-reset-filters" class="sn-shop-filter-btn sn-shop-filter-btn--ghost">Reset</button>
+                                </div>
+                            </div>
+
                             <div class="shop-best-sellers product__sidebar-single">
-                                <h3 class="product__sidebar-title">Best sellers</h3>
-                                <ul class="list-unstyled shop-best-sellers__list">
-                                    <li>
-                                        <div class="shop-best-sellers__img">
-                                            <img src="assets/images/shop/shop-best-sellers-img-1-1.jpg" alt="">
-                                        </div>
-                                        <div class="shop-best-sellers__content">
-                                            <div class="shop-best-sellers__review">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                            <h4 class="shop-best-sellers__title"><a
-                                                    href="product-details.html">Carrot</a></h4>
-                                            <p class="shop-best-sellers__rate">&#8377;9.00</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div class="shop-best-sellers__img">
-                                            <img src="assets/images/shop/shop-best-sellers-img-1-2.jpg" alt="">
-                                        </div>
-                                        <div class="shop-best-sellers__content">
-                                            <div class="shop-best-sellers__review">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                            <h4 class="shop-best-sellers__title"><a href="product-details.html">Green
-                                                    grapes</a></h4>
-                                            <p class="shop-best-sellers__rate">&#8377;16.00</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <div class="shop-best-sellers__img">
-                                            <img src="assets/images/shop/shop-best-sellers-img-1-3.jpg" alt="">
-                                        </div>
-                                        <div class="shop-best-sellers__content">
-                                            <div class="shop-best-sellers__review">
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                                <i class="fa fa-star"></i>
-                                            </div>
-                                            <h4 class="shop-best-sellers__title"><a
-                                                    href="product-details.html">Apples</a></h4>
-                                            <p class="shop-best-sellers__rate">&#8377;23.00</p>
-                                        </div>
-                                    </li>
+                                <h3 class="product__sidebar-title">Customer Favourites</h3>
+                                <ul class="list-unstyled shop-best-sellers__list" id="sn-best-sellers">
+                                    <!-- Populated dynamically by assets/js/shop.js -->
                                 </ul>
                             </div>
                         </div>
                     </div>
-                    <div class="col-xl-9 col-lg-9">
+
+                    <!-- Main Product Listing -->
+                    <div class="col-xl-9 col-lg-8">
                         <div class="product__items">
+                            <!-- Active Category Intro Banner -->
+                            <div class="sn-cat-banner" id="sn-category-banner">
+                                <div class="sn-cat-banner__content">
+                                    <span class="sn-cat-banner__eyebrow">Our Complete Collection</span>
+                                    <h3 class="sn-cat-banner__title">Everything Natural, All in One Place.</h3>
+                                    <p class="sn-cat-banner__desc">Explore our curated collection of 44 everyday essentials across 10 natural and traditional categories.</p>
+                                </div>
+                            </div>
+
                             <div class="row">
                                 <div class="col-xl-12">
                                     <div class="product__showing-result">
                                         <div class="product__showing-text-box">
-                                            <p class="product__showing-text">Showing 1–9 of 12 Results</p>
+                                            <p class="product__showing-text" id="sn-showing-text">Showing all 44 Products</p>
                                         </div>
                                         <div class="product__menu-showing-sort">
                                             <div class="product__menu">
-                                                <a href="products.html" class="product__menu-icon-one"><span
-                                                        class="icon-menu"></span></a>
-                                                <a href="products.html" class="product__menu-icon-two"><span
-                                                        class="icon-list"></span></a>
+                                                <a href="#grid" id="sn-view-grid" class="product__menu-icon-one is-active" aria-label="Grid view"><span class="icon-menu"></span></a>
+                                                <a href="#list" id="sn-view-list" class="product__menu-icon-two" aria-label="List view"><span class="icon-list"></span></a>
                                             </div>
                                             <div class="product__showing-sort">
-                                                <div class="select-box">
-                                                    <select class="wide">
-                                                        <option data-display="Sort by popular">Sort by popular</option>
-                                                        <option value="1">Sort by popular</option>
-                                                        <option value="2">Sort by Price</option>
-                                                        <option value="3">Sort by Ratings</option>
-                                                    </select>
-                                                </div>
+                                                <select id="sn-shop-sort" class="ignore sn-shop-sort-select" aria-label="Sort products">
+                                                    <option value="featured">Sort by Collection Order</option>
+                                                    <option value="price-asc">Price: Low to High</option>
+                                                    <option value="price-desc">Price: High to Low</option>
+                                                    <option value="name-asc">Name: A to Z</option>
+                                                </select>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
+
                             <div class="product__all">
-                                <div class="row">
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-1.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Bananas</a></h4>
-                                                    <p class="product__all-price">&#8377;18.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-2.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Potatos</a></h4>
-                                                    <p class="product__all-price">&#8377;22.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-3.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Apples</a></h4>
-                                                    <p class="product__all-price">&#8377;16.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-4.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Lettus</a></h4>
-                                                    <p class="product__all-price">&#8377;9.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-5.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a href="product-details.html">Brown
-                                                            bread</a></h4>
-                                                    <p class="product__all-price">&#8377;23.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-6.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Lemos</a></h4>
-                                                    <p class="product__all-price">&#8377;10.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-7.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a href="product-details.html">Red
-                                                            grapes</a></h4>
-                                                    <p class="product__all-price">&#8377;17.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-8.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Tomattos</a></h4>
-                                                    <p class="product__all-price">&#8377;23.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                    <!--Product All Single Start-->
-                                    <div class="col-xl-4 col-lg-4 col-md-6">
-                                        <div class="product__all-single">
-                                            <div class="product__all-single-inner">
-                                                <div class="product__all-img">
-                                                    <img src="assets/images/shop/shop-product-1-9.jpg" alt="">
-                                                </div>
-                                                <div class="product__all-content">
-                                                    <div class="product__all-review">
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                        <i class="fa fa-star"></i>
-                                                    </div>
-                                                    <h4 class="product__all-title"><a
-                                                            href="product-details.html">Onions</a></h4>
-                                                    <p class="product__all-price">&#8377;8.00</p>
-                                                    <div class="product__all-btn-box">
-                                                        <a href="cart.html" class="thm-btn product__all-btn">Add to
-                                                            cart</a>
-                                                    </div>
-                                                </div>
-                                                <div class="products__all-icon-boxes">
-                                                    <a href="#"><i class="far fa-heart"></i></a>
-                                                    <a href="#"><i class="fas fa-eye"></i></a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--Product All Single End-->
-                                </div>
-                                <div class="row">
-                                    <div class="col-xl-12">
-                                        <div class="shop-page__pagination">
-                                            <ul class="pg-pagination list-unstyled">
-                                                <li class="count"><a href="#">01</a></li>
-                                                <li class="count"><a href="#">02</a></li>
-                                                <li class="count"><a href="#">....</a></li>
-                                                <li class="count"><a href="#">05</a></li>
-                                                <li class="next">
-                                                    <a href="#" aria-label="Next"><i class="fa fa-angle-right"></i></a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
+                                <div class="row" id="sn-products-grid">
+                                    <!-- Populated dynamically with all 44 products by assets/js/shop.js -->
                                 </div>
                             </div>
                         </div>
@@ -618,7 +258,7 @@
                 </div>
             </div>
         </section>
-        <!--Product End-->
+        <!--Product Shop End-->
 
         <!--Subscribe One Start-->
         <section class="subscribe-one">
@@ -640,15 +280,16 @@
                         <div class="subscribe-one__shape-3 float-bob-x">
                             <img src="assets/images/shapes/subscribe-one-shape-3.png" alt="">
                         </div>
-                        <div class="row">
+                        <div class="row align-items-center">
                             <div class="col-xl-6">
                                 <div class="subscribe-one__left">
                                     <div class="icon">
                                         <span class="icon-folder"></span>
                                     </div>
                                     <div class="subscribe-one__title-box">
-                                        <span class="subscribe-one__tagline">Quisque vel ortor</span>
-                                        <h2 class="subscribe-one__title">Subscribe to newsletter</h2>
+                                        <span class="subscribe-one__tagline">Stay Connected</span>
+                                        <h2 class="subscribe-one__title">A Little Goodness in Your Inbox.</h2>
+                                        <p style="color: rgba(255,255,255,0.88); font-size: 14px; line-height: 1.5; margin: 6px 0 0;">Stay connected with Samruddhi Naturals. Get updates on our latest products, collections and offers.</p>
                                     </div>
                                 </div>
                             </div>
@@ -658,11 +299,10 @@
                                         <img src="assets/images/shapes/subscribe-one-shape-6.png" alt="">
                                     </div>
                                     <div class="subscribe-one__form-box">
-                                        <form class="subscribe-one__form mc-form" data-url="MC_FORM_URL">
+                                        <form class="subscribe-one__form">
                                             <div class="subscribe-one__input-box">
-                                                <input type="email" placeholder="Email Address" name="email">
-                                                <button type="submit" class="subscribe-one__btn"><i
-                                                        class="fas fa-paper-plane"></i></button>
+                                                <input type="email" placeholder="Enter your email" name="email" required>
+                                                <button type="submit" class="subscribe-one__btn" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
                                             </div>
                                         </form>
                                         <div class="mc-form__response"></div>
@@ -678,10 +318,8 @@
 
         <!--Site Footer Start-->
         <footer class="site-footer">
-            <div class="site-footer__bg"
-                style="background-image: url(assets/images/backgrounds/site-footer-bg-img.png);"></div>
-            <div class="site-footer__ripped-paper"
-                style="background-image: url(assets/images/shapes/site-footer-ripped-paper.png);"></div>
+            <div class="site-footer__bg" style="background-image: url(assets/images/backgrounds/site-footer-bg-img.png);"></div>
+            <div class="site-footer__ripped-paper" style="background-image: url(assets/images/shapes/site-footer-ripped-paper.png);"></div>
             <div class="container">
                 <div class="site-footer__top">
                     <div class="row">
@@ -691,15 +329,13 @@
                                     <a href="index.html"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" alt="The Samruddhi Naturals" width="180"></a>
                                 </div>
                                 <div class="footer-widget__about-text-box">
-                                    <p class="footer-widget__about-text">We’re Providing Everyday Fresh <br> and
-                                        Quality
-                                        Products.</p>
+                                    <p class="footer-widget__about-text">Naturally good choices for everyday living.<br>Follow us for everyday inspiration and updates.</p>
                                 </div>
                                 <div class="footer-widget__social-box">
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
-                                    <a href="#"><i class="fab fa-facebook"></i></a>
-                                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -710,10 +346,11 @@
                                 </div>
                                 <div class="footer-widget__explore-list-box">
                                     <ul class="footer-widget__explore-list list-unstyled">
-                                        <li><a href="about.html">About Company</a></li>
-                                        <li><a href="services.html">Our Services</a></li>
-                                        <li><a href="products.html">New Products</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="services.html">Services</a></li>
+                                        <li><a href="products.html">Shop &amp; All Categories</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -721,7 +358,7 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="300ms">
                             <div class="footer-widget__column footer-widget__contact">
                                 <div class="footer-widget__title-box">
-                                    <h3 class="footer-widget__title">Contact</h3>
+                                    <h3 class="footer-widget__title">Visit Store</h3>
                                 </div>
                                 <p class="footer-widget__contact-text">4/5 HD, Adi Kabir Ashram Main Rd,<br>
                                     Ganesha Block, Govindaraj Garden,<br>
@@ -735,7 +372,7 @@
                                     </li>
                                     <li>
                                         <div class="text">
-                                            <p><a href="mailto:info@example.com ">info@example.com</a></p>
+                                            <p><a href="mailto:info@example.com">info@example.com</a></p>
                                         </div>
                                     </li>
                                 </ul>
@@ -745,43 +382,43 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
                             <div class="footer-widget__column footer-widget__gallery">
                                 <div class="footer-widget__title-box">
-                                    <h3 class="footer-widget__title">Gallery</h3>
+                                    <h3 class="footer-widget__title">Our Collection</h3>
                                 </div>
                                 <ul class="footer-widget__gallery-list list-unstyled clearfix">
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-1.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-01-oils.svg" alt="Oils &amp; Extracts">
+                                            <a href="products.html?category=oils-natural-extracts" aria-label="Oils &amp; Natural Extracts"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-2.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-02-grains.svg" alt="Grains &amp; Millets">
+                                            <a href="products.html?category=grains-millets-rice" aria-label="Grains, Millets &amp; Rice"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-3.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-03-pulses-spices.svg" alt="Pulses &amp; Spices">
+                                            <a href="products.html?category=pulses-spices" aria-label="Pulses &amp; Spices"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-4.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Ghee &amp; Honey">
+                                            <a href="products.html?category=ghee-honey-sweeteners" aria-label="Ghee, Honey &amp; Natural Sweeteners"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-5.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-08-pickles.svg" alt="Pickles">
+                                            <a href="products.html?category=pickles-preserved-foods" aria-label="Pickles &amp; Preserved Foods"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-6.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-10-kitchenware.svg" alt="Organic Kitchenware">
+                                            <a href="products.html?category=organic-kitchenware-items" aria-label="Organic Kitchenware Items"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                 </ul>
@@ -796,7 +433,7 @@
                         <div class="col-xl-12">
                             <div class="site-footer__bottom-inner">
                                 <div class="site-footer__bottom-left">
-                                    <p class="site-footer__bottom-text">Copyright &copy; 2026 The Samruddhi Naturals. All rights reserved.</p>
+                                    <p class="site-footer__bottom-text">&copy; 2026 Samruddhi Naturals. All Rights Reserved.</p>
                                     <div class="high-reach-credit">
                                         <span>Designed, Developed &amp; Hosted by</span>
                                         <a href="https://highreach.media" target="_blank" rel="noopener">
@@ -806,11 +443,11 @@
                                 </div>
                                 <div class="site-footer__bottom-right">
                                     <ul class="list-unstyled site-footer__bottom-menu">
-                                        <li><a href="about.html">Terms & Conditions</a></li>
+                                        <li><a href="about.html">Terms &amp; Conditions</a></li>
                                         <li><span>/</span></li>
                                         <li><a href="about.html">Privacy Policy</a></li>
                                         <li><span>/</span></li>
-                                        <li><a href="about.html">Privacy Policy</a></li>
+                                        <li><a href="contact.html">Shipping &amp; Returns</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -820,36 +457,27 @@
             </div>
         </footer>
         <!--Site Footer End-->
-
-
-    </div><!-- /.page-wrapper -->
-
+    </div>
 
     <div class="mobile-nav__wrapper">
         <div class="mobile-nav__overlay mobile-nav__toggler"></div>
-        <!-- /.mobile-nav__overlay -->
         <div class="mobile-nav__content">
             <span class="mobile-nav__close mobile-nav__toggler"><i class="fa fa-times"></i></span>
-
             <div class="logo-box">
-                <a href="index.html" aria-label="logo image"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" width="150"
-                        alt="" /></a>
+                <a href="index.html" aria-label="logo image"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" width="150" alt="The Samruddhi Naturals" /></a>
             </div>
-            <!-- /.logo-box -->
             <div class="mobile-nav__container"></div>
-            <!-- /.mobile-nav__container -->
-
             <!-- Hidden phone and email
             <ul class="mobile-nav__contact list-unstyled">
                 <li>
                     <i class="fa fa-envelope"></i>
-                    <a href="mailto:needhelp@packageName__.com">needhelp@thesamruddhinaturals.com</a>
+                    <a href="mailto:needhelp@thesamruddhinaturals.com">needhelp@thesamruddhinaturals.com</a>
                 </li>
                 <li>
                     <i class="fa fa-phone-alt"></i>
                     <a href="tel:666-888-0000">666 888 0000</a>
                 </li>
-            </ul><!-- /.mobile-nav__contact -->
+            </ul>
             -->
             <div class="mobile-nav__top">
                 <div class="mobile-nav__social">
@@ -857,34 +485,25 @@
                     <a href="#" class="fab fa-facebook-square"></a>
                     <a href="#" class="fab fa-pinterest-p"></a>
                     <a href="#" class="fab fa-instagram"></a>
-                </div><!-- /.mobile-nav__social -->
-            </div><!-- /.mobile-nav__top -->
-
-
-
+                </div>
+            </div>
         </div>
-        <!-- /.mobile-nav__content -->
     </div>
-    <!-- /.mobile-nav__wrapper -->
 
     <div class="search-popup">
         <div class="search-popup__overlay search-toggler"></div>
-        <!-- /.search-popup__overlay -->
         <div class="search-popup__content">
-            <form action="#">
-                <label for="search" class="sr-only">search here</label><!-- /.sr-only -->
-                <input type="text" id="search" placeholder="Search Here..." />
+            <form action="products.html">
+                <label for="search" class="sr-only">Search products</label>
+                <input type="text" id="search" placeholder="Search oils, grains, ghee, spices..." />
                 <button type="submit" aria-label="search submit" class="thm-btn">
                     <i class="icon-magnifying-glass"></i>
                 </button>
             </form>
         </div>
-        <!-- /.search-popup__content -->
     </div>
-    <!-- /.search-popup -->
 
     <a href="#" data-target="html" class="scroll-to-target scroll-to-top"><i class="icon-up-arrow"></i></a>
-
 
     <script src="assets/vendors/jquery/jquery-3.6.0.min.js"></script>
     <script src="assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -912,11 +531,10 @@
     <script src="assets/vendors/circleType/jquery.lettering.min.js"></script>
     <script src="assets/vendors/nice-select/jquery.nice-select.min.js"></script>
 
-
-
-
-    <!-- template js -->
+    <!-- template & catalog js -->
     <script src="assets/js/samruddhi-naturals.js"></script>
+    <script src="assets/js/products-data.js"></script>
+    <script src="assets/js/shop.js"></script>
 </body>
 
 </html>

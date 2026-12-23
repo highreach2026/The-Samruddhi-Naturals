@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EEE7D7"/>
+    </linearGradient>
+    <linearGradient id="woodBowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A97449"/>
+      <stop offset="100%" stop-color="#6F4626"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg5)"/>
+  <circle cx="400" cy="300" r="215" fill="#E6DDC9" opacity="0.5"/>
+  <ellipse cx="400" cy="466" rx="195" ry="20" fill="#C9BFA9" opacity="0.5"/>
+  <!-- Wooden bowl filled with almonds, cashews, pistachios, walnuts -->
+  <g transform="translate(215, 225)">
+    <!-- Pile of assorted nuts & dry fruits -->
+    <!-- Almonds -->
+    <ellipse cx="120" cy="96" rx="34" ry="18" transform="rotate(-32 120 96)" fill="#B8743B" stroke="#7A481E" stroke-width="2"/>
+    <ellipse cx="185" cy="72" rx="36" ry="19" transform="rotate(14 185 72)" fill="#C58246" stroke="#7A481E" stroke-width="2"/>
+    <ellipse cx="250" cy="94" rx="34" ry="18" transform="rotate(35 250 94)" fill="#AA6631" stroke="#7A481E" stroke-width="2"/>
+    <!-- Cashews -->
+    <path d="M135 112 C110 85 135 55 162 72 C175 80 165 102 150 96 C140 92 146 112 135 112 Z" fill="#F2DEC0" stroke="#B79B74" stroke-width="2"/>
+    <path d="M210 112 C236 86 218 56 192 74 C178 84 188 104 202 98 C212 94 200 112 210 112 Z" fill="#F5E4CA" stroke="#B79B74" stroke-width="2"/>
+    <!-- Pistachios -->
+    <ellipse cx="165" cy="110" rx="22" ry="13" transform="rotate(-12 165 110)" fill="#89A853" stroke="#4F692A" stroke-width="2"/>
+    <ellipse cx="222" cy="112" rx="20" ry="12" transform="rotate(20 222 112)" fill="#96B460" stroke="#4F692A" stroke-width="2"/>
+    <!-- Golden raisins -->
+    <circle cx="95" cy="116" r="11" fill="#C98A2E"/>
+    <circle cx="272" cy="115" r="11" fill="#B57423"/>
+    <!-- Handcrafted wooden bowl -->
+    <path d="M25 112 C25 204 88 238 185 238 C282 238 345 204 345 112 Z" fill="url(#woodBowl)" stroke="#2A491D" stroke-width="2.5"/>
+    <path d="M62 158 Q185 182 308 158" fill="none" stroke="#D5A67A" stroke-width="2.5" opacity="0.4"/>
+    <ellipse cx="185" cy="112" rx="160" ry="20" fill="none" stroke="#2A491D" stroke-width="2.2"/>
+  </g>
+  <!-- Scattered almonds & green leaf foreground -->
+  <g transform="translate(520, 445)">
+    <ellipse cx="0" cy="0" rx="22" ry="11" transform="rotate(-15)" fill="#BA773E" stroke="#7A481E" stroke-width="2"/>
+    <ellipse cx="34" cy="10" rx="18" ry="10" transform="rotate(22)" fill="#89A853" stroke="#4F692A" stroke-width="2"/>
+  </g>
+</svg>

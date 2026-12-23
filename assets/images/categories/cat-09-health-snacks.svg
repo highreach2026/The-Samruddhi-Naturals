@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EEE7D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg9)"/>
+  <circle cx="400" cy="300" r="215" fill="#E6DEC9" opacity="0.52"/>
+  <ellipse cx="400" cy="466" rx="220" ry="20" fill="#C9BFA9" opacity="0.5"/>
+  <!-- Left: Multigrain health powder in stoneware bowl -->
+  <g transform="translate(175, 290)">
+    <path d="M22 60 Q102 -2 182 60 Z" fill="#CBB087"/>
+    <g fill="#9F8054" opacity="0.7">
+      <circle cx="76" cy="40" r="3"/><circle cx="106" cy="30" r="3.5"/><circle cx="136" cy="42" r="3"/>
+      <circle cx="94" cy="48" r="3"/><circle cx="122" cy="52" r="2.5"/>
+    </g>
+    <path d="M12 60 C12 134 50 166 102 166 C154 166 192 134 192 60 Z" fill="#FAF7F0" stroke="#2A491D" stroke-width="2.5"/>
+    <ellipse cx="102" cy="60" rx="90" ry="14" fill="none" stroke="#2A491D" stroke-width="2"/>
+  </g>
+  <!-- Right: Stack of rustic natural millet biscuits on ceramic plate -->
+  <g transform="translate(415, 255)">
+    <!-- Plate -->
+    <ellipse cx="105" cy="196" rx="115" ry="22" fill="#FAF7F0" stroke="#2A491D" stroke-width="2.5"/>
+    <!-- Biscuit 1 (bottom) -->
+    <ellipse cx="105" cy="180" rx="68" ry="22" fill="#B8834B" stroke="#7A5229" stroke-width="2"/>
+    <ellipse cx="105" cy="172" rx="68" ry="20" fill="#CFA068" stroke="#7A5229" stroke-width="2"/>
+    <!-- Biscuit 2 (middle) -->
+    <ellipse cx="108" cy="144" rx="66" ry="21" fill="#B8834B" stroke="#7A5229" stroke-width="2"/>
+    <ellipse cx="108" cy="136" rx="66" ry="19" fill="#D5A870" stroke="#7A5229" stroke-width="2"/>
+    <!-- Biscuit 3 (top) -->
+    <ellipse cx="102" cy="108" rx="64" ry="20" fill="#B8834B" stroke="#7A5229" stroke-width="2"/>
+    <ellipse cx="102" cy="100" rx="64" ry="18" fill="#DDB27C" stroke="#7A5229" stroke-width="2"/>
+    <!-- Grain speckles on top biscuit -->
+    <g fill="#7A5229" opacity="0.6">
+      <circle cx="84" cy="96" r="3"/><circle cx="106" cy="92" r="3"/><circle cx="124" cy="102" r="3"/>
+      <circle cx="96" cy="106" r="2.5"/><circle cx="114" cy="106" r="2.5"/>
+    </g>
+  </g>
+  <!-- Grain leaf sprig behind -->
+  <g stroke="#50A72C" stroke-width="2.5" fill="#7CA55D" opacity="0.55">
+    <path d="M405 240 Q412 165 445 118" fill="none"/>
+    <ellipse cx="426" cy="166" rx="8" ry="18" transform="rotate(28 426 166)"/>
+    <ellipse cx="406" cy="188" rx="8" ry="18" transform="rotate(-24 406 188)"/>
+  </g>
+</svg>

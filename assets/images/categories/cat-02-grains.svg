@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EEE7D7"/>
+    </linearGradient>
+    <linearGradient id="bowlClay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9885D"/>
+      <stop offset="100%" stop-color="#9A5934"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <circle cx="400" cy="300" r="215" fill="#E6DEC9" opacity="0.5"/>
+  <!-- Golden wheat & millet stalks rising behind -->
+  <g stroke="#B88A38" stroke-width="2.5" stroke-linecap="round" fill="#D9AE54">
+    <path d="M350 370 Q310 240 270 140" fill="none"/>
+    <ellipse cx="285" cy="180" rx="8" ry="16" transform="rotate(-35 285 180)"/>
+    <ellipse cx="272" cy="155" rx="7" ry="14" transform="rotate(-25 272 155)"/>
+    <ellipse cx="300" cy="210" rx="8" ry="16" transform="rotate(-40 300 210)"/>
+    <ellipse cx="295" cy="165" rx="7" ry="15" transform="rotate(15 295 165)"/>
+    <ellipse cx="312" cy="195" rx="8" ry="15" transform="rotate(12 312 195)"/>
+
+    <path d="M450 370 Q495 235 535 135" fill="none"/>
+    <ellipse cx="520" cy="175" rx="8" ry="16" transform="rotate(35 520 175)"/>
+    <ellipse cx="534" cy="150" rx="7" ry="14" transform="rotate(25 534 150)"/>
+    <ellipse cx="504" cy="206" rx="8" ry="16" transform="rotate(40 504 206)"/>
+    <ellipse cx="506" cy="162" rx="7" ry="15" transform="rotate(-15 506 162)"/>
+    <ellipse cx="492" cy="192" rx="8" ry="15" transform="rotate(-12 492 192)"/>
+
+    <path d="M400 350 L400 120" fill="none" stroke="#4D723B"/>
+    <ellipse cx="388" cy="160" rx="7" ry="15" transform="rotate(-20 388 160)" fill="#7A9E5E" stroke="#4D723B"/>
+    <ellipse cx="412" cy="160" rx="7" ry="15" transform="rotate(20 412 160)" fill="#7A9E5E" stroke="#4D723B"/>
+    <ellipse cx="386" cy="192" rx="8" ry="16" transform="rotate(-22 386 192)" fill="#7A9E5E" stroke="#4D723B"/>
+    <ellipse cx="414" cy="192" rx="8" ry="16" transform="rotate(22 414 192)" fill="#7A9E5E" stroke="#4D723B"/>
+    <ellipse cx="400" cy="130" rx="7" ry="14" fill="#7A9E5E" stroke="#4D723B"/>
+  </g>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="472" rx="195" ry="22" fill="#C9BFA9" opacity="0.5"/>
+  <!-- Left stoneware bowl (Red rice) -->
+  <g transform="translate(185, 340)">
+    <path d="M18 44 Q82 10 146 44 Z" fill="#A64B38"/>
+    <circle cx="52" cy="36" r="4" fill="#C76A54"/>
+    <circle cx="78" cy="28" r="4" fill="#C76A54"/>
+    <circle cx="104" cy="34" r="4" fill="#853525"/>
+    <path d="M10 44 C10 100 40 122 82 122 C124 122 154 100 154 44 Z" fill="#F6F2E8" stroke="#2A491D" stroke-width="2.5"/>
+    <ellipse cx="82" cy="44" rx="72" ry="12" fill="none" stroke="#2A491D" stroke-width="2"/>
+  </g>
+  <!-- Right stoneware bowl (Black rice) -->
+  <g transform="translate(460, 340)">
+    <path d="M18 44 Q82 10 146 44 Z" fill="#3B3540"/>
+    <circle cx="56" cy="34" r="3.5" fill="#635B6B"/>
+    <circle cx="88" cy="29" r="3.5" fill="#635B6B"/>
+    <circle cx="110" cy="36" r="3.5" fill="#231E26"/>
+    <path d="M10 44 C10 100 40 122 82 122 C124 122 154 100 154 44 Z" fill="#F6F2E8" stroke="#2A491D" stroke-width="2.5"/>
+    <ellipse cx="82" cy="44" rx="72" ry="12" fill="none" stroke="#2A491D" stroke-width="2"/>
+  </g>
+  <!-- Center main terracotta bowl (Millets / Ragi & Jowar) -->
+  <g transform="translate(275, 295)">
+    <path d="M22 65 Q125 -5 228 65 Z" fill="#E3C78B"/>
+    <!-- Grain texture dots -->
+    <g fill="#B68A45" opacity="0.8">
+      <circle cx="85" cy="48" r="4.5"/><circle cx="110" cy="35" r="4"/><circle cx="138" cy="38" r="4.5"/>
+      <circle cx="164" cy="48" r="4"/><circle cx="122" cy="54" r="4.5"/><circle cx="96" cy="60" r="4"/>
+      <circle cx="152" cy="60" r="4"/><circle cx="126" cy="24" r="3.5"/>
+    </g>
+    <path d="M12 64 C12 142 56 176 125 176 C194 176 238 142 238 64 Z" fill="url(#bowlClay)" stroke="#2A491D" stroke-width="2.5"/>
+    <path d="M40 112 Q125 130 210 112" fill="none" stroke="#F6F2E8" stroke-width="2" opacity="0.45"/>
+    <ellipse cx="125" cy="64" rx="113" ry="17" fill="none" stroke="#2A491D" stroke-width="2.2"/>
+  </g>
+</svg>

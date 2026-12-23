@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EDE5D5"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CC7D55"/>
+      <stop offset="60%" stop-color="#B1623D"/>
+      <stop offset="100%" stop-color="#8A4526"/>
+    </linearGradient>
+    <linearGradient id="clayLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D59069"/>
+      <stop offset="100%" stop-color="#A65A36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg10)"/>
+  <path d="M165 535 L165 265 A235 235 0 0 1 635 265 L635 535 Z" fill="#E6DCC6" opacity="0.52"/>
+  <ellipse cx="400" cy="482" rx="225" ry="20" fill="#C9BFA9" opacity="0.52"/>
+  <!-- Handmade Terracotta Clay Cooking Pot (Handi / Matka) -->
+  <g transform="translate(205, 225)">
+    <!-- Lid knob & lid -->
+    <circle cx="122" cy="14" r="14" fill="url(#clayLight)" stroke="#2A491D" stroke-width="2.5"/>
+    <path d="M44 58 Q122 14 200 58 Z" fill="url(#clayLight)" stroke="#2A491D" stroke-width="2.5"/>
+    <!-- Pot rim & rounded earthen body -->
+    <ellipse cx="122" cy="64" rx="78" ry="13" fill="#8A4526" stroke="#2A491D" stroke-width="2.5"/>
+    <path d="M48 68 C16 104 8 164 26 212 C44 246 80 256 122 256 C164 256 200 246 218 212 C236 164 228 104 196 68 Z" fill="url(#terracotta)" stroke="#2A491D" stroke-width="2.5"/>
+    <!-- Subtle traditional decorative etch band -->
+    <path d="M24 148 Q122 170 220 148" fill="none" stroke="#FAF7F0" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.5"/>
+    <path d="M54 110 C42 142 42 184 56 210" fill="none" stroke="#E5A885" stroke-width="6" stroke-linecap="round" opacity="0.38"/>
+  </g>
+  <!-- Handmade Clay Water Bottle on right -->
+  <g transform="translate(465, 165)">
+    <rect x="40" y="0" width="44" height="24" rx="6" fill="#C69A6B" stroke="#2A491D" stroke-width="2"/>
+    <path d="M44 24 L44 74 C44 96 14 114 14 152 L14 286 C14 304 28 314 48 314 L76 314 C96 314 110 304 110 286 L110 152 C110 114 80 96 80 74 L80 24 Z" fill="url(#clayLight)" stroke="#2A491D" stroke-width="2.5"/>
+    <line x1="18" y1="168" x2="106" y2="168" stroke="#FAF7F0" stroke-width="2" opacity="0.45"/>
+    <line x1="18" y1="178" x2="106" y2="178" stroke="#FAF7F0" stroke-width="2" opacity="0.35"/>
+    <path d="M32 140 L32 280" stroke="#F0BCA0" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <!-- Botanical leaf accent -->
+  <g transform="translate(170, 395)" fill="#50A72C" opacity="0.45">
+    <path d="M0 55 Q8 12 44 0 Q38 42 0 55 Z"/>
+  </g>
+</svg>

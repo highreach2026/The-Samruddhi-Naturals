@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#ECE6D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg6)"/>
+  <circle cx="400" cy="300" r="220" fill="#E4DCC7" opacity="0.52"/>
+  <!-- Overhead minimalist view of 3 ceramic seed dishes (Sabja, Chia, Pumpkin/Flax) -->
+  <!-- Dish 1: Sabja seeds (deep charcoal black) -->
+  <g transform="translate(270, 230)">
+    <circle cx="0" cy="6" r="102" fill="#C9BFA9" opacity="0.35"/>
+    <circle cx="0" cy="0" r="98" fill="#FAF7F0" stroke="#2A491D" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="78" fill="#323532"/>
+    <g fill="#5B615A">
+      <ellipse cx="-26" cy="-18" rx="6" ry="3.5" transform="rotate(30 -26 -18)"/>
+      <ellipse cx="14" cy="-32" rx="6" ry="3.5" transform="rotate(-20 14 -32)"/>
+      <ellipse cx="32" cy="12" rx="6" ry="3.5" transform="rotate(45 32 12)"/>
+      <ellipse cx="-12" cy="28" rx="6" ry="3.5" transform="rotate(-35 -12 28)"/>
+      <ellipse cx="4" cy="2" rx="6" ry="3.5" transform="rotate(15 4 2)"/>
+      <ellipse cx="-38" cy="14" rx="5.5" ry="3" transform="rotate(60 -38 14)"/>
+      <ellipse cx="26" cy="-12" rx="5.5" ry="3" transform="rotate(-55 26 -12)"/>
+    </g>
+  </g>
+  <!-- Dish 2: Chia seeds (speckled warm grey-brown) -->
+  <g transform="translate(525, 245)">
+    <circle cx="0" cy="6" r="96" fill="#C9BFA9" opacity="0.35"/>
+    <circle cx="0" cy="0" r="92" fill="#FAF7F0" stroke="#2A491D" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="72" fill="#7D766B"/>
+    <g fill="#DCD6C8">
+      <circle cx="-22" cy="-18" r="4"/><circle cx="16" cy="-28" r="3.5"/><circle cx="32" cy="6" r="4"/>
+      <circle cx="-10" cy="26" r="3.5"/><circle cx="8" cy="4" r="4"/><circle cx="-32" cy="12" r="3.5"/>
+    </g>
+    <g fill="#423D36">
+      <circle cx="-4" cy="-24" r="3.5"/><circle cx="24" cy="-8" r="4"/><circle cx="-20" cy="8" r="4"/>
+      <circle cx="14" cy="26" r="3.5"/><circle cx="-8" cy="-4" r="3.5"/>
+    </g>
+  </g>
+  <!-- Dish 3: Green Pumpkin / Sunflower / Flax medley -->
+  <g transform="translate(395, 415)">
+    <circle cx="0" cy="6" r="98" fill="#C9BFA9" opacity="0.35"/>
+    <circle cx="0" cy="0" r="94" fill="#FAF7F0" stroke="#2A491D" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="74" fill="#6F8F51"/>
+    <g fill="#A8C487">
+      <ellipse cx="-24" cy="-14" rx="14" ry="7" transform="rotate(-25 -24 -14)"/>
+      <ellipse cx="20" cy="-20" rx="14" ry="7" transform="rotate(30 20 -20)"/>
+      <ellipse cx="22" cy="22" rx="14" ry="7" transform="rotate(-35 22 22)"/>
+      <ellipse cx="-22" cy="24" rx="14" ry="7" transform="rotate(20 -22 24)"/>
+      <ellipse cx="0" cy="4" rx="14" ry="7" transform="rotate(5 0 4)"/>
+    </g>
+  </g>
+  <!-- Subtle botanical leaf accent -->
+  <path d="M168 380 Q210 340 245 360 Q212 405 168 380 Z" fill="#50A72C" opacity="0.45"/>
+</svg>

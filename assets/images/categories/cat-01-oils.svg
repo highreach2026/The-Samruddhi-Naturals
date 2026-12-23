@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EFE9DA"/>
+    </linearGradient>
+    <linearGradient id="oilGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C95D"/>
+      <stop offset="55%" stop-color="#DDA02E"/>
+      <stop offset="100%" stop-color="#B97B1A"/>
+    </linearGradient>
+    <linearGradient id="oilAmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B949"/>
+      <stop offset="100%" stop-color="#9E5E1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <!-- Soft architectural arch backdrop -->
+  <path d="M180 540 L180 260 A220 220 0 0 1 620 260 L620 540 Z" fill="#E6DEC9" opacity="0.55"/>
+  <!-- Delicate botanical leaves behind -->
+  <g fill="none" stroke="#4D723B" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
+    <path d="M235 440 Q210 340 250 230"/>
+    <path d="M225 385 Q185 355 190 320 Q220 335 225 385" fill="#6F9456" stroke="none" opacity="0.35"/>
+    <path d="M232 325 Q195 290 212 255 Q240 278 232 325" fill="#6F9456" stroke="none" opacity="0.35"/>
+    <path d="M565 440 Q595 345 555 245"/>
+    <path d="M578 370 Q618 340 612 302 Q582 320 578 370" fill="#6F9456" stroke="none" opacity="0.35"/>
+    <path d="M570 308 Q604 275 588 242 Q560 265 570 308" fill="#6F9456" stroke="none" opacity="0.35"/>
+  </g>
+  <!-- Ground shadow -->
+  <ellipse cx="400" cy="488" rx="190" ry="20" fill="#C9BFA9" opacity="0.5"/>
+  <!-- Tall primary glass oil bottle -->
+  <g transform="translate(300, 125)">
+    <!-- Cork stopper -->
+    <rect x="64" y="0" width="44" height="32" rx="6" fill="#C69A6B"/>
+    <rect x="64" y="18" width="44" height="14" fill="#AE8254" opacity="0.5"/>
+    <!-- Bottle neck -->
+    <path d="M68 32 L68 92 C68 118 28 135 28 175 L28 335 C28 350 40 360 56 360 L116 360 C132 360 144 350 144 335 L144 175 C144 135 104 118 104 92 L104 32 Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#2A491D" stroke-width="2.5"/>
+    <!-- Golden oil liquid -->
+    <path d="M35 178 C35 162 48 152 86 152 C124 152 137 162 137 178 L137 332 C137 345 127 353 114 353 L58 353 C45 353 35 345 35 332 Z" fill="url(#oilGold)"/>
+    <!-- Oil surface highlight -->
+    <ellipse cx="86" cy="176" rx="51" ry="8" fill="#FBE18D" opacity="0.7"/>
+    <!-- Glass reflection -->
+    <path d="M48 188 L48 325" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+    <!-- Minimalist cream paper label -->
+    <rect x="46" y="215" width="80" height="86" rx="4" fill="#FAF7F0" stroke="#DDD3BE" stroke-width="1.5"/>
+    <path d="M86 238 C76 254 73 263 73 271 A13 13 0 0 0 99 271 C99 263 96 254 86 238 Z" fill="#DDA02E"/>
+    <path d="M86 247 C82 256 81 262 81 268 A6 6 0 0 0 92 269" fill="none" stroke="#FAF7F0" stroke-width="2" stroke-linecap="round"/>
+    <line x1="62" y1="291" x2="110" y2="291" stroke="#2A491D" stroke-width="2" opacity="0.4"/>
+  </g>
+  <!-- Smaller round essential oil bottle -->
+  <g transform="translate(462, 275)">
+    <rect x="38" y="0" width="28" height="24" rx="5" fill="#2A491D"/>
+    <path d="M40 24 L40 52 C40 66 10 78 10 112 L10 185 C10 198 20 208 34 208 L70 208 C84 208 94 198 94 185 L94 112 C94 78 64 66 64 52 L64 24 Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#2A491D" stroke-width="2.5"/>
+    <path d="M16 112 C16 96 32 90 52 90 C72 90 88 96 88 112 L88 183 C88 194 79 202 68 202 L36 202 C25 202 16 194 16 183 Z" fill="url(#oilAmber)"/>
+    <path d="M26 116 L26 178" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <!-- Groundnut & sesame accents -->
+  <g transform="translate(232, 435)">
+    <ellipse cx="32" cy="26" rx="22" ry="13" transform="rotate(-18 32 26)" fill="#D7B284" stroke="#8C6239" stroke-width="2"/>
+    <ellipse cx="64" cy="36" rx="18" ry="11" transform="rotate(14 64 36)" fill="#C9A06F" stroke="#8C6239" stroke-width="2"/>
+    <circle cx="96" cy="44" r="4" fill="#2A491D" opacity="0.7"/>
+    <circle cx="108" cy="40" r="3.5" fill="#8C6239" opacity="0.75"/>
+    <circle cx="104" cy="50" r="3" fill="#2A491D" opacity="0.6"/>
+  </g>
+</svg>

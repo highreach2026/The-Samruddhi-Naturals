@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF7F4"/>
+      <stop offset="100%" stop-color="#EFE6DC"/>
+    </linearGradient>
+    <linearGradient id="pinkSalt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6D5CE"/>
+      <stop offset="100%" stop-color="#E2A49A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg7)"/>
+  <path d="M190 520 L190 280 A210 210 0 0 1 610 280 L610 520 Z" fill="#ECDDD5" opacity="0.55"/>
+  <ellipse cx="400" cy="462" rx="185" ry="20" fill="#CDBFB8" opacity="0.5"/>
+  <!-- Ceramic pinch bowl filled with pink salt -->
+  <g transform="translate(240, 235)">
+    <!-- Mound of fine pink salt -->
+    <path d="M26 105 Q160 5 294 105 Z" fill="url(#pinkSalt)"/>
+    <!-- Crystalline sparkle facets -->
+    <g fill="#FFFFFF" opacity="0.65">
+      <polygon points="120,68 128,62 134,70 126,76"/>
+      <polygon points="175,54 185,48 190,58 180,62"/>
+      <polygon points="150,84 158,78 164,86 154,92"/>
+      <polygon points="212,78 220,73 224,82 215,86"/>
+      <polygon points="94,86 102,80 107,89 98,93"/>
+    </g>
+    <!-- Wooden pinch scoop -->
+    <path d="M210 78 L315 8" stroke="#C09062" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="202" cy="84" rx="26" ry="15" transform="rotate(-34 202 84)" fill="#D2A476" stroke="#8C6239" stroke-width="2"/>
+    <!-- Matte ceramic bowl -->
+    <path d="M16 104 C16 190 76 224 160 224 C244 224 304 190 304 104 Z" fill="#F8F5EE" stroke="#2A491D" stroke-width="2.5"/>
+    <ellipse cx="160" cy="104" rx="144" ry="19" fill="none" stroke="#2A491D" stroke-width="2"/>
+  </g>
+  <!-- Raw Himalayan pink salt rock crystals on side -->
+  <g transform="translate(175, 405)">
+    <polygon points="28,4 58,18 52,52 14,58 0,30" fill="#E4A398" stroke="#B67268" stroke-width="2"/>
+    <polygon points="28,4 58,18 32,32 10,20" fill="#F3CFC7" opacity="0.7"/>
+  </g>
+  <g transform="translate(550, 418)">
+    <polygon points="22,0 48,14 42,44 10,48 0,24" fill="#DC988D" stroke="#B67268" stroke-width="2"/>
+    <polygon points="22,0 48,14 26,26 8,14" fill="#F4D3CB" opacity="0.7"/>
+  </g>
+</svg>

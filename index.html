@@ -4,25 +4,19 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Home One || The Samruddhi Naturals || The Samruddhi Naturals HTML 5 Template </title>
+    <title>The Samruddhi Naturals | Rooted in Nature. Made for Everyday Living.</title>
     <!-- favicons Icons -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicons/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicons/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicons/favicon-16x16.png" />
     <link rel="manifest" href="assets/images/favicons/site.webmanifest" />
-    <meta name="description" content="The Samruddhi Naturals HTML 5 Template " />
+    <meta name="description" content="The Samruddhi Naturals — Discover everyday essentials inspired by nature and tradition. Wood-pressed oils, heirloom grains, millets, pulses, spices, ghee, honey, pickles and handmade clay kitchenware in Bengaluru." />
 
     <!-- fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/vendors/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="assets/vendors/animate/animate.min.css" />
@@ -49,6 +43,7 @@
     <!-- template styles -->
     <link rel="stylesheet" href="assets/css/samruddhi-naturals.css" />
     <link rel="stylesheet" href="assets/css/samruddhi-naturals-responsive.css" />
+    <link rel="stylesheet" href="assets/css/samruddhi-editorial.css" />
 </head>
 
 <body class="custom-cursor">
@@ -56,15 +51,10 @@
     <div class="custom-cursor__cursor"></div>
     <div class="custom-cursor__cursor-two"></div>
 
-
-
-
-
     <div class="preloader">
         <div class="preloader__image"></div>
     </div>
     <!-- /.preloader -->
-
 
     <div class="page-wrapper">
         <header class="main-header">
@@ -77,12 +67,12 @@
                         <div class="main-header__top">
                             <div class="main-header__top-inner">
                                 <div class="main-header__top-left">
-                                    <p class="main-header__top-left-text">Welcome to our Organic Store The Samruddhi Naturals!</p>
+                                    <p class="main-header__top-left-text">Rooted in Nature. Made for Everyday Living.</p>
                                     <div class="main-header__social">
-                                        <a href="#"><i class="fab fa-twitter"></i></a>
-                                        <a href="#"><i class="fab fa-facebook"></i></a>
-                                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                        <a href="#"><i class="fab fa-instagram"></i></a>
+                                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                     </div>
                                 </div>
                                 <div class="main-header__top-right">
@@ -114,9 +104,9 @@
                                 <div class="main-menu__wrapper">
                                     <div class="main-menu__wrapper-inner">
                                         <div class="main-menu__main-menu-box">
-                                            <a href="#" class="mobile-nav__toggler"><i class="fa fa-bars"></i></a>
+                                            <a href="#" class="mobile-nav__toggler" aria-label="Toggle Menu"><i class="fa fa-bars"></i></a>
                                             <ul class="main-menu__list">
-                                                <li>
+                                                <li class="current">
                                                     <a href="index.html">Home</a>
                                                 </li>
                                                 <li>
@@ -140,17 +130,14 @@
                                             <div class="main-menu__search-cart-btn">
                                                 <div class="main-menu__search-cart-box">
                                                     <div class="main-menu__search-box">
-                                                        <a href="#" class="main-menu__search search-toggler "><i
-                                                                class="icon-magnifying-glass"></i> Search here</a>
+                                                        <a href="#" class="main-menu__search search-toggler"><i class="icon-magnifying-glass"></i> Search here</a>
                                                     </div>
                                                     <div class="main-menu__cart-box">
-                                                        <a href="cart.html"
-                                                            class="main-menu__cart icon-shopping-cart"></a>
+                                                        <a href="cart.html" class="main-menu__cart icon-shopping-cart" aria-label="View Cart"></a>
                                                     </div>
                                                 </div>
                                                 <div class="main-menu__btn-box">
-                                                    <a href="products.html" class="thm-btn main-menu__btn">Shop
-                                                        now</a>
+                                                    <a href="products.html" class="thm-btn main-menu__btn">Shop now</a>
                                                 </div>
                                             </div>
                                         </div>
@@ -167,314 +154,109 @@
             <div class="sticky-header__content"></div><!-- /.sticky-header__content -->
         </div><!-- /.stricky-header -->
 
-        <!--Main Slider Start-->
-        <section class="main-slider clearfix">
-            <div class="swiper-container thm-swiper__slider" data-swiper-options='{"slidesPerView": 1, "loop": true,
-                "effect": "fade",
-                "pagination": {
-                "el": "#main-slider-pagination",
-                "type": "bullets",
-                "clickable": true
-                },
-                "navigation": {
-                "nextEl": "#main-slider__swiper-button-next",
-                "prevEl": "#main-slider__swiper-button-prev"
-                },
-                "autoplay": {
-                "delay": 5000
-                }}'>
-                <div class="swiper-wrapper">
-
-                    <div class="swiper-slide">
-                        <div class="main-slider-bg-shape"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape.png);"></div>
-                        <div class="main-slider-bg-shape-two"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape-two.png);"></div>
-                        <div class="main-slider__shape-1 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-1.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-2 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-2.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-3 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-3.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-4 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-4.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-5 zoominout">
-                            <img src="assets/images/shapes/main-slider-shape-5.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-6 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-6.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-7 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-7.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-8 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-8.png" alt="">
-                        </div>
-                        <div class="main-slider__img-one">
-                            <img src="assets/images/resources/main-slider-img-1.png" alt="" class="img-bounce">
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-xl-12">
-                                    <div class="main-slider__content">
-                                        <div class="main-slider__shape-9 float-bob-y">
-                                            <img src="assets/images/shapes/main-slider-shape-9.png" alt="">
-                                        </div>
-                                        <h4 class="main-slider__sub-title">Select only Organic Products</h4>
-                                        <h2 class="main-slider__title">Choose the <br> healthy food.</h2>
-                                        <div class="main-slider__btn-box">
-                                            <a href="about.html" class="thm-btn main-slider__btn-one">Learn more</a>
-                                            <a href="products.html" class="thm-btn main-slider__btn-two">Shop now</a>
-                                        </div>
-                                    </div>
-                                </div>
+        <!--Hero Section Start-->
+        <section class="sn-hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="sn-hero__content wow fadeInUp" data-wow-delay="100ms">
+                            <span class="sn-hero__eyebrow">The Samruddhi Naturals</span>
+                            <h1 class="sn-hero__title">The Goodness You Deserve.</h1>
+                            <p class="sn-hero__subtitle">Discover everyday essentials that bring nature, goodness and simplicity to your home.</p>
+                            <div class="sn-hero__actions">
+                                <a href="products.html" class="thm-btn sn-hero__btn-primary">Explore Our Collection</a>
+                                <a href="about.html" class="sn-hero__btn-secondary">About Us <i class="icon-right-arrow"></i></a>
                             </div>
+                            <p class="sn-hero__tagline-note">Rooted in Nature. Made for Everyday Living.</p>
                         </div>
                     </div>
-
-                    <div class="swiper-slide">
-                        <div class="main-slider-bg-shape"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape.png);"></div>
-                        <div class="main-slider-bg-shape-two"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape-two.png);"></div>
-                        <div class="main-slider__shape-1 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-1.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-2 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-2.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-3 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-3.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-4 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-4.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-5 zoominout">
-                            <img src="assets/images/shapes/main-slider-shape-5.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-6 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-6.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-7 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-7.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-8 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-8.png" alt="">
-                        </div>
-                        <div class="main-slider__img-one">
-                            <img src="assets/images/resources/main-slider-img-1.png" alt="" class="img-bounce">
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-xl-12">
-                                    <div class="main-slider__content">
-                                        <div class="main-slider__shape-9 float-bob-y">
-                                            <img src="assets/images/shapes/main-slider-shape-9.png" alt="">
-                                        </div>
-                                        <h4 class="main-slider__sub-title">Select only Organic Products</h4>
-                                        <h2 class="main-slider__title">Choose the <br> healthy food.</h2>
-                                        <div class="main-slider__btn-box">
-                                            <a href="about.html" class="thm-btn main-slider__btn-one">Learn more</a>
-                                            <a href="products.html" class="thm-btn main-slider__btn-two">Shop now</a>
-                                        </div>
-                                    </div>
-                                </div>
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="sn-hero__visual wow fadeInRight" data-wow-delay="200ms">
+                            <div class="sn-hero__arch"></div>
+                            <div class="sn-hero__bottles">
+                                <img src="assets/images/resources/swayambu-bottle-01.png" alt="Wood Pressed Sunflower Oil" class="sn-hero__bottle sn-hero__bottle--left">
+                                <img src="assets/images/resources/swayambu-bottle-02.png" alt="Wood Pressed Groundnut Oil" class="sn-hero__bottle sn-hero__bottle--center">
+                                <img src="assets/images/resources/swayambu-bottle-03.png" alt="Wood Pressed Coconut Oil" class="sn-hero__bottle sn-hero__bottle--right">
                             </div>
+                            <div class="sn-hero__pill-tag">10 Curated Natural Categories &bull; Everyday Essentials</div>
                         </div>
                     </div>
-
-                    <div class="swiper-slide">
-                        <div class="main-slider-bg-shape"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape.png);"></div>
-                        <div class="main-slider-bg-shape-two"
-                            style="background-image: url(assets/images/shapes/main-slider-bg-shape-two.png);"></div>
-                        <div class="main-slider__shape-1 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-1.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-2 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-2.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-3 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-3.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-4 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-4.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-5 zoominout">
-                            <img src="assets/images/shapes/main-slider-shape-5.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-6 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-6.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-7 float-bob-y">
-                            <img src="assets/images/shapes/main-slider-shape-7.png" alt="">
-                        </div>
-                        <div class="main-slider__shape-8 float-bob-x">
-                            <img src="assets/images/shapes/main-slider-shape-8.png" alt="">
-                        </div>
-                        <div class="main-slider__img-one">
-                            <img src="assets/images/resources/main-slider-img-1.png" alt="" class="img-bounce">
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-xl-12">
-                                    <div class="main-slider__content">
-                                        <div class="main-slider__shape-9 float-bob-y">
-                                            <img src="assets/images/shapes/main-slider-shape-9.png" alt="">
-                                        </div>
-                                        <h4 class="main-slider__sub-title">Select only Organic Products</h4>
-                                        <h2 class="main-slider__title">Choose the <br> healthy food.</h2>
-                                        <div class="main-slider__btn-box">
-                                            <a href="about.html" class="thm-btn main-slider__btn-one">Learn more</a>
-                                            <a href="products.html" class="thm-btn main-slider__btn-two">Shop now</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-
                 </div>
-
-                <!-- If we need navigation buttons -->
-
-
             </div>
         </section>
-        <!--Main Slider End-->
+        <!--Hero Section End-->
 
         <!--Feature One Start-->
         <section class="feature-one">
             <div class="container">
                 <div class="feature-one__inner">
                     <ul class="feature-one__list list-unstyled">
-                        <!--feature One Single Start-->
                         <li>
                             <div class="feature-one__single">
                                 <div class="feature-one__icon">
-                                    <span class="icon-global-shipping"></span>
+                                    <span class="icon-organic-food"></span>
                                 </div>
                                 <div class="feature-one__content">
-                                    <h3 class="feature-one__title">Return Policy</h3>
-                                    <p class="feature-one__subtitle">Money back guarantee</p>
+                                    <h3 class="feature-one__title">Inspired by Nature</h3>
+                                    <p class="feature-one__subtitle">Natural &amp; traditional choices</p>
                                 </div>
                             </div>
                         </li>
-                        <!--feature One Single End-->
-                        <!--feature One Single Start-->
                         <li>
                             <div class="feature-one__single">
                                 <div class="feature-one__icon">
-                                    <span class="icon-free-delivery"></span>
+                                    <span class="icon-diet"></span>
                                 </div>
                                 <div class="feature-one__content">
-                                    <h3 class="feature-one__title">Free shipping</h3>
-                                    <p class="feature-one__subtitle">On all orders over &#8377;60.00</p>
+                                    <h3 class="feature-one__title">10 Curated Categories</h3>
+                                    <p class="feature-one__subtitle">Oils, grains, spices &amp; more</p>
                                 </div>
                             </div>
                         </li>
-                        <!--feature One Single End-->
-                        <!--feature One Single Start-->
+                        <li>
+                            <div class="feature-one__single">
+                                <div class="feature-one__icon">
+                                    <span class="icon-harvest"></span>
+                                </div>
+                                <div class="feature-one__content">
+                                    <h3 class="feature-one__title">Tradition in Every Choice</h3>
+                                    <p class="feature-one__subtitle">Heritage for modern homes</p>
+                                </div>
+                            </div>
+                        </li>
                         <li>
                             <div class="feature-one__single">
                                 <div class="feature-one__icon">
                                     <span class="icon-store"></span>
                                 </div>
                                 <div class="feature-one__content">
-                                    <h3 class="feature-one__title">Store locator</h3>
-                                    <p class="feature-one__subtitle">Find your nearest store</p>
+                                    <h3 class="feature-one__title">RT Nagar, Bengaluru</h3>
+                                    <p class="feature-one__subtitle">Visit our store in person</p>
                                 </div>
                             </div>
                         </li>
-                        <!--feature One Single End-->
-                        <!--feature One Single Start-->
-                        <li>
-                            <div class="feature-one__single">
-                                <div class="feature-one__icon">
-                                    <span class="icon-payment-security"></span>
-                                </div>
-                                <div class="feature-one__content">
-                                    <h3 class="feature-one__title">Secure payment</h3>
-                                    <p class="feature-one__subtitle">Your money is 100% secure</p>
-                                </div>
-                            </div>
-                        </li>
-                        <!--feature One Single End-->
                     </ul>
                 </div>
             </div>
         </section>
         <!--Feature One End-->
 
-
-        <!--About One Start-->
+        <!--Introduction Section Start-->
         <section class="about-one">
-            <div class="about-one__shape-11 float-bob-y">
-                <img src="assets/images/shapes/about-one-shape-11.png" alt="">
-            </div>
             <div class="container">
-                <div class="row">
+                <div class="row align-items-center">
                     <div class="col-xl-6">
                         <div class="about-one__left">
-                            <div class="about-one__img-box wow slideInLeft" data-wow-delay="100ms"
-                                data-wow-duration="2500ms">
-                                <div class="about-one__big-text">The Samruddhi Naturals</div>
-                                <div class="about-one__shape-1">
-                                    <img src="assets/images/shapes/about-one-shape-1.png" alt="">
-                                </div>
-                                <div class="about-one__shape-2">
-                                    <img src="assets/images/shapes/about-one-shape-2.png" alt="">
-                                </div>
-                                <div class="about-one__shape-3">
-                                    <img src="assets/images/shapes/about-one-shape-3.png" alt="">
-                                </div>
-                                <div class="about-one__shape-4 float-bob-y">
-                                    <img src="assets/images/shapes/about-one-shape-4.png" alt="">
-                                </div>
-                                <div class="about-one__shape-5 zoominout">
-                                    <img src="assets/images/shapes/about-one-shape-5.png" alt="">
-                                </div>
-                                <div class="about-one__shape-6 float-bob-x">
-                                    <img src="assets/images/shapes/about-one-shape-6.png" alt="">
-                                </div>
-                                <div class="about-one__shape-7 zoominout">
-                                    <img src="assets/images/shapes/about-one-shape-7.png" alt="">
-                                </div>
-                                <div class="about-one__shape-8 float-bob-y">
-                                    <img src="assets/images/shapes/about-one-shape-8.png" alt="">
-                                </div>
-                                <div class="about-one__shape-9">
-                                    <img src="assets/images/shapes/about-one-shape-9.png" alt="">
-                                </div>
-                                <div class="about-one__shape-10 float-bob-x">
-                                    <img src="assets/images/shapes/about-one-shape-10.png" alt="">
-                                </div>
-                                <div class="about-one__img">
-                                    <img src="assets/images/resources/about-one-img-1.png" alt="">
-                                </div>
-                                <div class="about-one__experience-box">
-                                    <div class="about-one__experience-icon">
-                                        <span class="icon-organic"></span>
-                                    </div>
-                                    <div class="about-one__experience-text">
-                                        <p><span>30</span>Years of experience</p>
-                                    </div>
-                                </div>
+                            <div class="sn-pd-media wow slideInLeft" data-wow-delay="100ms" data-wow-duration="1500ms">
+                                <img src="assets/images/categories/cat-04-ghee-honey.svg" alt="The Samruddhi Naturals Traditional Pantry Collection">
                             </div>
                         </div>
                     </div>
                     <div class="col-xl-6">
                         <div class="about-one__right">
                             <div class="section-title text-left">
-                                <span class="section-title__tagline">Farming with Love</span>
-                                <h2 class="section-title__title">Organic & healthy fresh
-                                    food provider</h2>
+                                <span class="section-title__tagline">Rooted in Nature. Made for Everyday Living.</span>
+                                <h2 class="section-title__title">A Natural Choice for Everyday Living.</h2>
                             </div>
                             <ul class="about-one__points-box list-unstyled">
                                 <li>
@@ -482,7 +264,7 @@
                                         <span class="fa fa-check"></span>
                                     </div>
                                     <div class="text">
-                                        <p>The natural products</p>
+                                        <p>Inspired by nature &amp; tradition</p>
                                     </div>
                                 </li>
                                 <li>
@@ -490,309 +272,333 @@
                                         <span class="fa fa-check"></span>
                                     </div>
                                     <div class="text">
-                                        <p>Everyday fresh food</p>
+                                        <p>Everyday kitchen essentials</p>
                                     </div>
                                 </li>
                             </ul>
-                            <p class="about-one__text-1">We connect buyers and sellers of natural, organic products who
-                                are so beguiled demoralized charms of pleasure.</p>
-                            <p class="about-one__text-2">Aliquam viverra arcu. Donec aliquet blandit enim. Suspendisse
-                                id quam sed eros tincidunt luctus sit amet eu nibh egestas tempus turpis, sit amet
-                                mattis magna varius non.</p>
+                            <p class="about-one__text-1">At Samruddhi Naturals, we bring together a collection of everyday essentials inspired by nature and tradition.</p>
+                            <p class="about-one__text-2">From oils and wholesome grains to flavourful spices and traditional favourites, discover products that make everyday living feel a little more natural.</p>
                             <div class="about-one__bottom">
                                 <div class="about-one__bottom-icon">
                                     <img src="assets/images/icon/about-one-icon-1.png" alt="">
                                 </div>
                                 <div class="text">
-                                    <h3>Every day fresh and quality products <br> for
-                                        you deliver at doorstep</h3>
+                                    <h3>Samruddhi Naturals &ndash; <br>Bringing Goodness Closer to Home.</h3>
                                 </div>
                             </div>
                             <div class="about-one__btn-box">
-                                <a href="about.html" class="about-one__btn thm-btn">Discover more</a>
+                                <a href="about.html" class="about-one__btn thm-btn">Discover Our Story</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!--About One End-->
+        <!--Introduction Section End-->
 
-        <!--Categories One Start-->
-        <section class="categories-one">
+        <!--Our Categories (All 10 Categories) Start-->
+        <section class="sn-categories-section" id="categories">
             <div class="container">
                 <div class="section-title text-center">
                     <span class="section-title__tagline">Our Categories</span>
-                    <h2 class="section-title__title">What we’re offering to
-                        <br> customers</h2>
+                    <h2 class="section-title__title">Everything Natural, All in One Place.</h2>
+                    <p class="sn-section-lead">Explore our collection of everyday essentials.</p>
                 </div>
-                <div class="row">
-                    <!--Categories One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="100ms">
-                        <div class="categories-one__single categories-one__single-1">
-                            <div class="categories-one__img-box">
-                                <div class="categories-one__img">
-                                    <img src="assets/images/resources/categories-one-img-1.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="categories-one__content">
-                                <div class="categories-one__content-shape-1"
-                                    style="background-image: url(assets/images/shapes/categories-one-content-shape-1.png);">
-                                </div>
-                                <h3 class="categories-one__title"><a href="agriculture-services.html">Vegetables</a>
-                                </h3>
-                                <p class="categories-one__text">When nothing prevents our <br> to we like best be.</p>
-                            </div>
-                            <div class="categories-one__arrow-box">
-                                <a href="agriculture-services.html" class="categories-one__arrow"><i
-                                        class="icon-right-arrow"></i></a>
-                            </div>
+
+                <div class="sn-cat-grid">
+                    <!-- 01 -->
+                    <a href="products.html?category=oils-natural-extracts" class="sn-cat-card wow fadeInUp" data-wow-delay="50ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-01-oils.svg" alt="Oils &amp; Natural Extracts" loading="lazy">
+                            <span class="sn-cat-card__num">01</span>
                         </div>
-                    </div>
-                    <!--Categories One Single End-->
-                    <!--Categories One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="200ms">
-                        <div class="categories-one__single categories-one__single-2">
-                            <div class="categories-one__img-box">
-                                <div class="categories-one__img">
-                                    <img src="assets/images/resources/categories-one-img-2.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="categories-one__content">
-                                <div class="categories-one__content-shape-1"
-                                    style="background-image: url(assets/images/shapes/categories-one-content-shape-2.png);">
-                                </div>
-                                <h3 class="categories-one__title"><a href="farming-products.html">Fresh fruits</a></h3>
-                                <p class="categories-one__text">When nothing prevents our <br> to we like best be.</p>
-                            </div>
-                            <div class="categories-one__arrow-box">
-                                <a href="farming-products.html" class="categories-one__arrow"><i
-                                        class="icon-right-arrow"></i></a>
-                            </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Oils &amp; Natural Extracts</h3>
+                            <p class="sn-cat-card__desc">Everyday oils and natural extracts for your home.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
                         </div>
-                    </div>
-                    <!--Categories One Single End-->
-                    <!--Categories One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="categories-one__single categories-one__single-3">
-                            <div class="categories-one__img-box">
-                                <div class="categories-one__img">
-                                    <img src="assets/images/resources/categories-one-img-3.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="categories-one__content">
-                                <div class="categories-one__content-shape-1"
-                                    style="background-image: url(assets/images/shapes/categories-one-content-shape-3.png);">
-                                </div>
-                                <h3 class="categories-one__title"><a href="organic-services.html">Spices</a></h3>
-                                <p class="categories-one__text">When nothing prevents our <br> to we like best be.</p>
-                            </div>
-                            <div class="categories-one__arrow-box">
-                                <a href="organic-services.html" class="categories-one__arrow"><i
-                                        class="icon-right-arrow"></i></a>
-                            </div>
+                    </a>
+
+                    <!-- 02 -->
+                    <a href="products.html?category=grains-millets-rice" class="sn-cat-card wow fadeInUp" data-wow-delay="100ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-02-grains.svg" alt="Grains, Millets &amp; Rice" loading="lazy">
+                            <span class="sn-cat-card__num">02</span>
                         </div>
-                    </div>
-                    <!--Categories One Single End-->
-                    <!--Categories One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
-                        <div class="categories-one__single categories-one__single-4">
-                            <div class="categories-one__img-box">
-                                <div class="categories-one__img">
-                                    <img src="assets/images/resources/categories-one-img-4.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="categories-one__content">
-                                <div class="categories-one__content-shape-1"
-                                    style="background-image: url(assets/images/shapes/categories-one-content-shape-4.png);">
-                                </div>
-                                <h3 class="categories-one__title"><a href="delivery-services.html">Dried products</a>
-                                </h3>
-                                <p class="categories-one__text">When nothing prevents our <br> to we like best be.</p>
-                            </div>
-                            <div class="categories-one__arrow-box">
-                                <a href="delivery-services.html" class="categories-one__arrow"><i
-                                        class="icon-right-arrow"></i></a>
-                            </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Grains, Millets &amp; Rice</h3>
+                            <p class="sn-cat-card__desc">Wholesome staples for everyday meals.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
                         </div>
-                    </div>
-                    <!--Categories One Single End-->
+                    </a>
+
+                    <!-- 03 -->
+                    <a href="products.html?category=pulses-spices" class="sn-cat-card wow fadeInUp" data-wow-delay="150ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-03-pulses-spices.svg" alt="Pulses &amp; Spices" loading="lazy">
+                            <span class="sn-cat-card__num">03</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Pulses &amp; Spices</h3>
+                            <p class="sn-cat-card__desc">Essential ingredients that bring flavour to your kitchen.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 04 -->
+                    <a href="products.html?category=ghee-honey-sweeteners" class="sn-cat-card wow fadeInUp" data-wow-delay="200ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Ghee, Honey &amp; Natural Sweeteners" loading="lazy">
+                            <span class="sn-cat-card__num">04</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Ghee, Honey &amp; Natural Sweeteners</h3>
+                            <p class="sn-cat-card__desc">Traditional favourites for everyday indulgence.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 05 -->
+                    <a href="products.html?category=dry-fruits" class="sn-cat-card wow fadeInUp" data-wow-delay="250ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-05-dry-fruits.svg" alt="Dry Fruits" loading="lazy">
+                            <span class="sn-cat-card__num">05</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Dry Fruits</h3>
+                            <p class="sn-cat-card__desc">Simple additions to your everyday pantry.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 06 -->
+                    <a href="products.html?category=seeds" class="sn-cat-card wow fadeInUp" data-wow-delay="50ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-06-seeds.svg" alt="Seeds" loading="lazy">
+                            <span class="sn-cat-card__num">06</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Seeds</h3>
+                            <p class="sn-cat-card__desc">A variety of seeds for everyday use.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 07 -->
+                    <a href="products.html?category=salt" class="sn-cat-card wow fadeInUp" data-wow-delay="100ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-07-salt.svg" alt="Salt" loading="lazy">
+                            <span class="sn-cat-card__num">07</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Salt</h3>
+                            <p class="sn-cat-card__desc">An essential for every kitchen.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 08 -->
+                    <a href="products.html?category=pickles-preserved-foods" class="sn-cat-card wow fadeInUp" data-wow-delay="150ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-08-pickles.svg" alt="Pickles &amp; Preserved Foods" loading="lazy">
+                            <span class="sn-cat-card__num">08</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Pickles &amp; Preserved Foods</h3>
+                            <p class="sn-cat-card__desc">Traditional flavours that make every meal special.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 09 -->
+                    <a href="products.html?category=health-foods-snacks" class="sn-cat-card wow fadeInUp" data-wow-delay="200ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-09-health-snacks.svg" alt="Health Foods &amp; Snacks" loading="lazy">
+                            <span class="sn-cat-card__num">09</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Health Foods &amp; Snacks</h3>
+                            <p class="sn-cat-card__desc">Everyday options for mindful snacking.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- 10 -->
+                    <a href="products.html?category=organic-kitchenware-items" class="sn-cat-card wow fadeInUp" data-wow-delay="250ms">
+                        <div class="sn-cat-card__media">
+                            <img src="assets/images/categories/cat-10-kitchenware.svg" alt="Organic Kitchenware Items" loading="lazy">
+                            <span class="sn-cat-card__num">10</span>
+                        </div>
+                        <div class="sn-cat-card__body">
+                            <h3 class="sn-cat-card__title">Organic Kitchenware Items</h3>
+                            <p class="sn-cat-card__desc">Traditional kitchen essentials for your home.</p>
+                            <span class="sn-cat-card__cta">Explore <i class="icon-right-arrow"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="products.html" class="thm-btn">Explore All Categories</a>
                 </div>
             </div>
         </section>
-        <!--Categories One End-->
+        <!--Our Categories End-->
 
-        <!--Banner One Start-->
-        <section class="banner-one">
+        <!--Editorial Collection Banners Start-->
+        <section class="sn-editorial-banners">
             <div class="container">
-                <div class="row">
+                <div class="row g-4">
                     <div class="col-xl-6 col-lg-6">
-                        <div class="banner-one__left wow slideInLeft" data-wow-delay="100ms" data-wow-duration="2500ms">
-                            <div class="banner-one__inner">
-                                <div class="banner-one__img-1">
-                                    <img src="assets/images/resources/banner-img-1.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-1">
-                                    <img src="assets/images/shapes/banner-shape-1.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-2">
-                                    <img src="assets/images/shapes/banner-shape-2.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-3">
-                                    <img src="assets/images/shapes/banner-shape-3.png" alt="">
-                                </div>
-                                <p class="banner-one__tagline">100% Organic</p>
-                                <h3 class="banner-one__title">Quality organic
-                                    <br> food store</h3>
-                                <div class="banner-one__btn-box">
-                                    <a href="product-details.html" class="banner-one__btn thm-btn">Shop now</a>
-                                </div>
+                        <div class="sn-editorial-card sn-editorial-card--sage wow fadeInLeft" data-wow-delay="100ms">
+                            <div>
+                                <span class="sn-editorial-card__tag">Your Everyday Collection of Natural Goodness</span>
+                                <h3 class="sn-editorial-card__title">Discover Your Everyday Favourites.</h3>
+                                <p class="sn-editorial-card__text">Explore products that bring together familiar flavours, everyday essentials and traditional choices.</p>
+                            </div>
+                            <div>
+                                <a href="products.html" class="thm-btn">Shop the Collection</a>
                             </div>
                         </div>
                     </div>
                     <div class="col-xl-6 col-lg-6">
-                        <div class="banner-one__right wow slideInRight" data-wow-delay="100ms"
-                            data-wow-duration="2500ms">
-                            <div class="banner-one__inner banner-one__inner-2">
-                                <div class="banner-one__img-2">
-                                    <img src="assets/images/resources/banner-img-2.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-1">
-                                    <img src="assets/images/shapes/banner-shape-4.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-5">
-                                    <img src="assets/images/shapes/banner-shape-5.png" alt="">
-                                </div>
-                                <div class="banner-one__shape-6">
-                                    <img src="assets/images/shapes/banner-shape-6.png" alt="">
-                                </div>
-                                <p class="banner-one__tagline">100% Organic</p>
-                                <h3 class="banner-one__title">Healthy products
-                                    <br> everyday</h3>
-                                <div class="banner-one__btn-box">
-                                    <a href="product-details.html" class="banner-one__btn thm-btn">Shop now</a>
-                                </div>
+                        <div class="sn-editorial-card sn-editorial-card--beige wow fadeInRight" data-wow-delay="150ms">
+                            <div>
+                                <span class="sn-editorial-card__tag">Tradition Meets Today</span>
+                                <h3 class="sn-editorial-card__title">The Goodness of Tradition, For Today’s Homes.</h3>
+                                <p class="sn-editorial-card__text">From familiar kitchen ingredients to traditional essentials, discover products that make everyday living feel special.</p>
+                            </div>
+                            <div>
+                                <a href="products.html" class="thm-btn sn-hero__btn-primary">View All Products</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!--Banner One End-->
+        <!--Editorial Collection Banners End-->
 
-        <!--Hot Products Start-->
+        <!--Customer Favourites / Signature Wood-Pressed Oils Start-->
         <section class="hot-products">
             <div class="container">
                 <div class="section-title text-center">
-                    <span class="section-title__tagline">Checkout New Products</span>
-                    <h2 class="section-title__title">Today’s new hotest products
-                        <br> available now</h2>
+                    <span class="section-title__tagline">Customer Favourites</span>
+                    <h2 class="section-title__title">Loved for Everyday Living.</h2>
+                    <p class="sn-section-lead">Discover popular picks from our collection and find your next everyday favourite.</p>
                 </div>
                 <div class="samruddhi-featured-grid">
-                    <!-- Featured Product 1 -->
-                    <div class="samruddhi-featured-card">
-                        <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="100ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__badge">
-                                <span class="samruddhi-featured-card__price">&#8377;570</span>
-                                <span class="samruddhi-featured-card__unit">1 LITRE</span>
-                            </a>
+                    <!-- Featured Product 1: Sunflower Oil -->
+                    <div class="samruddhi-featured-card-col">
+                        <div class="samruddhi-featured-card">
+                            <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="100ms">
+                                <a href="product-details.html?id=sunflower-oil" class="samruddhi-featured-card__badge">
+                                    <span class="samruddhi-featured-card__price">&#8377;570</span>
+                                    <span class="samruddhi-featured-card__unit">1 LITRE</span>
+                                </a>
+                            </div>
+                            <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="100ms">
+                                <a href="product-details.html?id=sunflower-oil" class="samruddhi-featured-card__bottle-link">
+                                    <img src="assets/images/resources/swayambu-bottle-01.png" alt="Sunflower Oil" class="samruddhi-featured-card__bottle">
+                                </a>
+                            </div>
+                            <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="200ms">
+                                <img src="assets/images/resources/swayambu-floating-01.png" alt="" class="samruddhi-featured-card__floating">
+                            </div>
                         </div>
-                        <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="100ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__bottle-link">
-                                <img src="assets/images/resources/swayambu-bottle-01.png" alt="Featured Product 1" class="samruddhi-featured-card__bottle">
-                            </a>
-                        </div>
-                        <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="200ms">
-                            <img src="assets/images/resources/swayambu-floating-01.png" alt="" class="samruddhi-featured-card__floating">
-                        </div>
-                    </div>
-                    <!-- Featured Product 2 -->
-                    <div class="samruddhi-featured-card">
-                        <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="200ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__bottle-link">
-                                <img src="assets/images/resources/swayambu-bottle-02.png" alt="Featured Product 2" class="samruddhi-featured-card__bottle">
-                            </a>
-                        </div>
-                        <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="300ms">
-                            <img src="assets/images/resources/swayambu-floating-02.png" alt="" class="samruddhi-featured-card__floating">
-                        </div>
-                        <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="200ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__badge">
-                                <span class="samruddhi-featured-card__price">&#8377;389</span>
-                                <span class="samruddhi-featured-card__unit">1 LITRE</span>
-                            </a>
+                        <div class="sn-bottle-caption">
+                            <h4 class="sn-bottle-caption__title"><a href="product-details.html?id=sunflower-oil">Sunflower Oil</a></h4>
+                            <p class="sn-bottle-caption__sub">An everyday cooking essential</p>
                         </div>
                     </div>
-                    <!-- Featured Product 3 -->
-                    <div class="samruddhi-featured-card">
-                        <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="300ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__bottle-link">
-                                <img src="assets/images/resources/swayambu-bottle-03.png" alt="Featured Product 3" class="samruddhi-featured-card__bottle">
-                            </a>
+
+                    <!-- Featured Product 2: Groundnut Oil -->
+                    <div class="samruddhi-featured-card-col">
+                        <div class="samruddhi-featured-card">
+                            <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="200ms">
+                                <a href="product-details.html?id=groundnut-oil" class="samruddhi-featured-card__bottle-link">
+                                    <img src="assets/images/resources/swayambu-bottle-02.png" alt="Groundnut Oil" class="samruddhi-featured-card__bottle">
+                                </a>
+                            </div>
+                            <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="300ms">
+                                <img src="assets/images/resources/swayambu-floating-02.png" alt="" class="samruddhi-featured-card__floating">
+                            </div>
+                            <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="200ms">
+                                <a href="product-details.html?id=groundnut-oil" class="samruddhi-featured-card__badge">
+                                    <span class="samruddhi-featured-card__price">&#8377;398</span>
+                                    <span class="samruddhi-featured-card__unit">1 LITRE</span>
+                                </a>
+                            </div>
                         </div>
-                        <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="400ms">
-                            <img src="assets/images/resources/swayambu-floating-03.png" alt="" class="samruddhi-featured-card__floating">
-                        </div>
-                        <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="300ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__badge">
-                                <span class="samruddhi-featured-card__price">&#8377;749</span>
-                                <span class="samruddhi-featured-card__unit">1 LITRE</span>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- Featured Product 4 -->
-                    <div class="samruddhi-featured-card">
-                        <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="400ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__bottle-link">
-                                <img src="assets/images/resources/swayambu-bottle-04.png" alt="Featured Product 4" class="samruddhi-featured-card__bottle">
-                            </a>
-                        </div>
-                        <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="500ms">
-                            <img src="assets/images/resources/swayambu-floating-04.png" alt="" class="samruddhi-featured-card__floating">
-                        </div>
-                        <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="400ms">
-                            <a href="product-details.html" class="samruddhi-featured-card__badge">
-                                <span class="samruddhi-featured-card__price">&#8377;594</span>
-                                <span class="samruddhi-featured-card__unit">1 LITRE</span>
-                            </a>
+                        <div class="sn-bottle-caption">
+                            <h4 class="sn-bottle-caption__title"><a href="product-details.html?id=groundnut-oil">Groundnut Oil</a></h4>
+                            <p class="sn-bottle-caption__sub">Traditional everyday versatility</p>
                         </div>
                     </div>
+
+                    <!-- Featured Product 3: Coconut Oil -->
+                    <div class="samruddhi-featured-card-col">
+                        <div class="samruddhi-featured-card">
+                            <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="300ms">
+                                <a href="product-details.html?id=coconut-oil" class="samruddhi-featured-card__bottle-link">
+                                    <img src="assets/images/resources/swayambu-bottle-03.png" alt="Coconut Oil" class="samruddhi-featured-card__bottle">
+                                </a>
+                            </div>
+                            <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="400ms">
+                                <img src="assets/images/resources/swayambu-floating-03.png" alt="" class="samruddhi-featured-card__floating">
+                            </div>
+                            <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="300ms">
+                                <a href="product-details.html?id=coconut-oil" class="samruddhi-featured-card__badge">
+                                    <span class="samruddhi-featured-card__price">&#8377;749</span>
+                                    <span class="samruddhi-featured-card__unit">1 LITRE</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="sn-bottle-caption">
+                            <h4 class="sn-bottle-caption__title"><a href="product-details.html?id=coconut-oil">Coconut Oil</a></h4>
+                            <p class="sn-bottle-caption__sub">A versatile household essential</p>
+                        </div>
+                    </div>
+
+                    <!-- Featured Product 4: Black Sesame Oil -->
+                    <div class="samruddhi-featured-card-col">
+                        <div class="samruddhi-featured-card">
+                            <div class="samruddhi-featured-card__bottle-wrap wow bounceInDown" data-wow-delay="400ms">
+                                <a href="product-details.html?id=black-sesame-oil" class="samruddhi-featured-card__bottle-link">
+                                    <img src="assets/images/resources/swayambu-bottle-04.png" alt="Black Sesame Oil" class="samruddhi-featured-card__bottle">
+                                </a>
+                            </div>
+                            <div class="samruddhi-featured-card__floating-wrap wow zoomIn" data-wow-delay="500ms">
+                                <img src="assets/images/resources/swayambu-floating-04.png" alt="" class="samruddhi-featured-card__floating">
+                            </div>
+                            <div class="samruddhi-featured-card__badge-wrap wow zoomIn" data-wow-delay="400ms">
+                                <a href="product-details.html?id=black-sesame-oil" class="samruddhi-featured-card__badge">
+                                    <span class="samruddhi-featured-card__price">&#8377;595</span>
+                                    <span class="samruddhi-featured-card__unit">1 KG</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="sn-bottle-caption">
+                            <h4 class="sn-bottle-caption__title"><a href="product-details.html?id=black-sesame-oil">Black Sesame Oil</a></h4>
+                            <p class="sn-bottle-caption__sub">Traditional choice for your kitchen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="products.html?category=oils-natural-extracts" class="thm-btn">Explore All Oils &amp; Extracts</a>
                 </div>
             </div>
         </section>
-        <!--Hot Products End-->
+        <!--Customer Favourites End-->
 
-        <!--Why Choose One Start-->
+        <!--Why Samruddhi Naturals Start-->
         <section class="why-choose-one">
-            <div class="why-choose-one__bg"
-                style="background-image: url(assets/images/backgrounds/why-choose-one-bg.jpg);">
-            </div>
-            <div class="why-choose-one__shape-1 float-bob-y">
-                <img src="assets/images/shapes/why-choose-one-shape-1.png" alt="">
-            </div>
-            <div class="why-choose-one__shape-2 float-bob-x">
-                <img src="assets/images/shapes/why-choose-one-shape-2.png" alt="">
-            </div>
-            <div class="why-choose-one__shape-3">
-                <img src="assets/images/shapes/why-choose-one-shape-3.png" alt="">
-            </div>
-            <div class="why-choose-one__shape-4">
-                <img src="assets/images/shapes/why-choose-one-shape-4.png" alt="">
-            </div>
-            <div class="why-choose-one__img-1 wow fadeInUp" data-wow-duration="1500ms">
-                <img src="assets/images/resources/why-choose-one-img-1.png" alt="">
-            </div>
-            <div class="why-choose-one__img-2 wow fadeInDown" data-wow-duration="1500ms">
-                <img src="assets/images/resources/why-choose-one-img-2.png" alt="">
-            </div>
+            <div class="why-choose-one__bg" style="background-image: url(assets/images/backgrounds/why-choose-one-bg.jpg);"></div>
             <div class="container">
-                <div class="row">
-                    <div class="col-xl-6 col-lg-8">
+                <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-7">
                         <div class="why-choose-one__left">
                             <div class="section-title text-left">
-                                <span class="section-title__tagline">Why Choose The Samruddhi Naturals</span>
-                                <h2 class="section-title__title">Few reasons for people
-                                    choosing The Samruddhi Naturals</h2>
+                                <span class="section-title__tagline">Why Samruddhi Naturals?</span>
+                                <h2 class="section-title__title">Everyday Essentials. A More Natural Choice.</h2>
                             </div>
                             <div class="row">
                                 <div class="col-xl-6 col-lg-6 col-md-6">
@@ -800,19 +606,8 @@
                                         <div class="why-choose-one__icon">
                                             <span class="icon-organic-food"></span>
                                         </div>
-                                        <h4 class="why-choose-one__title">Organic products</h4>
-                                        <p class="why-choose-one__text">Lorem ipsum dolor sit amet, sectetur adipiscing
-                                            elit.</p>
-                                    </div>
-                                </div>
-                                <div class="col-xl-6 col-lg-6 col-md-6">
-                                    <div class="why-choose-one__single">
-                                        <div class="why-choose-one__icon">
-                                            <span class="icon-apple"></span>
-                                        </div>
-                                        <h4 class="why-choose-one__title">Organic fruit</h4>
-                                        <p class="why-choose-one__text">Lorem ipsum dolor sit amet, sectetur adipiscing
-                                            elit.</p>
+                                        <h4 class="why-choose-one__title">Inspired by Nature</h4>
+                                        <p class="why-choose-one__text">A collection centred around natural and traditional products.</p>
                                     </div>
                                 </div>
                                 <div class="col-xl-6 col-lg-6 col-md-6">
@@ -820,9 +615,17 @@
                                         <div class="why-choose-one__icon">
                                             <span class="icon-diet"></span>
                                         </div>
-                                        <h4 class="why-choose-one__title">Daily fresh</h4>
-                                        <p class="why-choose-one__text">Lorem ipsum dolor sit amet, sectetur adipiscing
-                                            elit.</p>
+                                        <h4 class="why-choose-one__title">A Variety of Choices</h4>
+                                        <p class="why-choose-one__text">From kitchen staples to everyday lifestyle essentials.</p>
+                                    </div>
+                                </div>
+                                <div class="col-xl-6 col-lg-6 col-md-6">
+                                    <div class="why-choose-one__single">
+                                        <div class="why-choose-one__icon">
+                                            <span class="icon-harvest"></span>
+                                        </div>
+                                        <h4 class="why-choose-one__title">Tradition in Every Choice</h4>
+                                        <p class="why-choose-one__text">Familiar products that bring traditional goodness into modern homes.</p>
                                     </div>
                                 </div>
                                 <div class="col-xl-6 col-lg-6 col-md-6">
@@ -830,491 +633,136 @@
                                         <div class="why-choose-one__icon">
                                             <span class="icon-salad"></span>
                                         </div>
-                                        <h4 class="why-choose-one__title">Natural items</h4>
-                                        <p class="why-choose-one__text">Lorem ipsum dolor sit amet, sectetur adipiscing
-                                            elit.</p>
+                                        <h4 class="why-choose-one__title">For Everyday Living</h4>
+                                        <p class="why-choose-one__text">Essentials for your kitchen, your home and your daily routine.</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-xl-6 col-lg-4"></div>
+                    <div class="col-xl-6 col-lg-5">
+                        <div class="sn-why-collage wow fadeInRight" data-wow-delay="150ms">
+                            <div class="sn-why-collage__item">
+                                <img src="assets/images/categories/cat-02-grains.svg" alt="Grains, Millets &amp; Rice" loading="lazy">
+                            </div>
+                            <div class="sn-why-collage__item">
+                                <img src="assets/images/categories/cat-03-pulses-spices.svg" alt="Pulses &amp; Spices" loading="lazy">
+                            </div>
+                            <div class="sn-why-collage__item">
+                                <img src="assets/images/categories/cat-08-pickles.svg" alt="Pickles &amp; Preserved Foods" loading="lazy">
+                            </div>
+                            <div class="sn-why-collage__item">
+                                <img src="assets/images/categories/cat-10-kitchenware.svg" alt="Organic Kitchenware Items" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        <!--Why Choose One End-->
+        <!--Why Samruddhi Naturals End-->
 
-        <!--Team One Start-->
-        <section class="team-one">
+        <!--Making Natural Products Part of Everyday Living + Our Collection Start-->
+        <section class="sn-story-section">
             <div class="container">
-                <div class="section-title text-center">
-                    <span class="section-title__tagline">Meet the Farmers</span>
-                    <h2 class="section-title__title">Awesome farmers team
-                        <br> here to help you</h2>
-                </div>
-                <div class="row">
-                    <!--Team One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="100ms">
-                        <div class="team-one__single">
-                            <div class="team-one__img-box">
-                                <div class="team-one__shape-1">
-                                    <img src="assets/images/shapes/team-one-shape-1.png" alt="">
-                                </div>
-                                <div class="team-one__shape-2">
-                                    <img src="assets/images/shapes/team-one-shape-2.png" alt="">
-                                </div>
-                                <div class="team-one__img">
-                                    <img src="assets/images/team/team-1-1.png" alt="">
-                                    <div class="team-one__social">
-                                        <a href="#"><i class="fab fa-twitter"></i></a>
-                                        <a href="#"><i class="fab fa-facebook"></i></a>
-                                        <a href="#"><i class="fab fa-instagram"></i></a>
-                                    </div>
-                                </div>
+                <div class="sn-story-box wow fadeInUp" data-wow-delay="100ms">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <div class="section-title text-left mb-3">
+                                <span class="section-title__tagline">Making Natural Products Part of Everyday Living</span>
+                                <h2 class="section-title__title">Rooted in Nature. Made for Everyday Life.</h2>
                             </div>
-                            <div class="team-one__content-box">
-                                <h3 class="team-one__name"><a href="team.html">Kevin martin</a></h3>
-                                <p class="team-one__sub-title">Senior Farmer</p>
+                            <p class="sn-story-box__lead">We believe that the little choices we make every day matter. That’s why Samruddhi Naturals brings together a thoughtful collection of products inspired by nature, traditional choices and everyday living.</p>
+                            <a href="products.html" class="thm-btn">View All Products</a>
+                        </div>
+                        <div class="col-lg-6 mt-4 mt-lg-0">
+                            <div class="section-title text-left mb-2">
+                                <span class="section-title__tagline">Our Collection</span>
+                                <h3 style="font-size: 26px; font-weight: 800; color: var(--sn-heading);">A World of Natural Goodness.</h3>
+                            </div>
+                            <p style="color: var(--sn-text); margin-bottom: 18px;">Explore a thoughtfully brought-together collection of products for your everyday needs.</p>
+                            <div class="sn-highlight-pills">
+                                <a href="product-details.html?id=ghee" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Ghee"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Ghee</h4>
+                                        <p class="sn-mini-product__price">&#8377;1,850/kg</p>
+                                    </div>
+                                </a>
+                                <a href="product-details.html?id=honey" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Honey"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Honey</h4>
+                                        <p class="sn-mini-product__price">&#8377;950/kg</p>
+                                    </div>
+                                </a>
+                                <a href="product-details.html?id=bamboo-rice" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-02-grains.svg" alt="Bamboo Rice"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Bamboo Rice</h4>
+                                        <p class="sn-mini-product__price">&#8377;580/kg</p>
+                                    </div>
+                                </a>
+                                <a href="product-details.html?id=natural-jaggery" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Natural Jaggery"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Natural Jaggery</h4>
+                                        <p class="sn-mini-product__price">&#8377;230/kg</p>
+                                    </div>
+                                </a>
+                                <a href="product-details.html?id=pink-salt" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-07-salt.svg" alt="Pink Salt"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Pink Salt</h4>
+                                        <p class="sn-mini-product__price">&#8377;150/kg</p>
+                                    </div>
+                                </a>
+                                <a href="product-details.html?id=handmade-clay-pots" class="sn-mini-product">
+                                    <div class="sn-mini-product__thumb"><img src="assets/images/categories/cat-10-kitchenware.svg" alt="Handmade Clay Pots"></div>
+                                    <div>
+                                        <h4 class="sn-mini-product__name">Handmade Clay Pots</h4>
+                                        <p class="sn-mini-product__price">Explore</p>
+                                    </div>
+                                </a>
                             </div>
                         </div>
                     </div>
-                    <!--Team One Single End-->
-                    <!--Team One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="200ms">
-                        <div class="team-one__single">
-                            <div class="team-one__img-box">
-                                <div class="team-one__shape-1">
-                                    <img src="assets/images/shapes/team-one-shape-1.png" alt="">
-                                </div>
-                                <div class="team-one__shape-2">
-                                    <img src="assets/images/shapes/team-one-shape-2.png" alt="">
-                                </div>
-                                <div class="team-one__img">
-                                    <img src="assets/images/team/team-1-2.png" alt="">
-                                    <div class="team-one__social">
-                                        <a href="#"><i class="fab fa-twitter"></i></a>
-                                        <a href="#"><i class="fab fa-facebook"></i></a>
-                                        <a href="#"><i class="fab fa-instagram"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="team-one__content-box">
-                                <h3 class="team-one__name"><a href="team.html">Aleesha brown</a></h3>
-                                <p class="team-one__sub-title">Senior Farmer</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Team One Single End-->
-                    <!--Team One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="team-one__single">
-                            <div class="team-one__img-box">
-                                <div class="team-one__shape-1">
-                                    <img src="assets/images/shapes/team-one-shape-1.png" alt="">
-                                </div>
-                                <div class="team-one__shape-2">
-                                    <img src="assets/images/shapes/team-one-shape-2.png" alt="">
-                                </div>
-                                <div class="team-one__img">
-                                    <img src="assets/images/team/team-1-3.png" alt="">
-                                    <div class="team-one__social">
-                                        <a href="#"><i class="fab fa-twitter"></i></a>
-                                        <a href="#"><i class="fab fa-facebook"></i></a>
-                                        <a href="#"><i class="fab fa-instagram"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="team-one__content-box">
-                                <h3 class="team-one__name"><a href="team.html">Mike hardson</a></h3>
-                                <p class="team-one__sub-title">Senior Farmer</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Team One Single End-->
                 </div>
             </div>
         </section>
-        <!--Team One End-->
+        <!--Making Natural Products Part of Everyday Living End-->
 
-        <!--Testimonial One Start-->
-        <section class="testimonial-one">
-            <div class="testimonial-one__bg-img"
-                style="background-image: url(assets/images/backgrounds/testimonial-one__bg-img.jpg);"></div>
-            <div class="testimonial-one__bg-img-2">
-                <img src="assets/images/backgrounds/testimonial-one__bg-img-2.png" alt="">
-            </div>
-            <div class="testimonial-one__bg-shape">
-                <img src="assets/images/shapes/testimonial-one-shape-3.png" alt="">
-            </div>
+        <!--Final Call to Action & Contact Invitation Start-->
+        <section class="sn-cta-contact-band">
             <div class="container">
-                <div class="row">
-                    <div class="col-xl-4 col-lg-5">
-                        <div class="testimonial-one__left">
-                            <div class="section-title text-left">
-                                <span class="section-title__tagline">Our Feedbacks</span>
-                                <h2 class="section-title__title">What they’re
-                                    talking about our
-                                    company?</h2>
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <div class="sn-editorial-card sn-editorial-card--sage">
+                            <div>
+                                <span class="sn-editorial-card__tag">Everyday Essentials, Naturally</span>
+                                <h2 class="sn-editorial-card__title">Bring Home a Little More Goodness.</h2>
+                                <p class="sn-editorial-card__text">Make everyday choices feel more natural with Samruddhi Naturals.</p>
                             </div>
-                            <p class="testimonial-one__text">Aliquam viverra arcu. Donec aliquet blandit enim feugiat.
-                                Suspendisse id quam sed eros tincidunt luctus sit amet eu nibh tempus turpis.</p>
-                            <div class="testimonial-one__btn-box">
-                                <a href="testimonials.html" class="testimonial-one__btn thm-btn">View all
-                                    testimonials</a>
+                            <div>
+                                <a href="products.html" class="thm-btn">Explore Our Products</a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-xl-8 col-lg-7">
-                        <div class="testimonial-one__right">
-                            <div class="testimonial-one__img-2">
-                                <img src="assets/images/testimonial/testimonial-1-2.jpg" alt="">
+                    <div class="col-lg-5">
+                        <div class="sn-editorial-card sn-editorial-card--beige">
+                            <div>
+                                <span class="sn-editorial-card__tag">Contact Us</span>
+                                <h2 class="sn-editorial-card__title">We’d Love to Hear From You.</h2>
+                                <p class="sn-editorial-card__text">Have a question about our products or need help with an order? We’re just a message away.</p>
                             </div>
-                            <div class="testimonial-one__shape-1 float-bob-y">
-                                <img src="assets/images/shapes/testimonial-one-shape-1.png" alt="">
-                            </div>
-                            <div class="testimonial-one__shape-2 float-bob-x">
-                                <img src="assets/images/shapes/testimonial-one-shape-2.png" alt="">
-                            </div>
-                            <div class="testimonial-one__carousel owl-carousel owl-theme thm-owl__carousel"
-                                data-owl-options='{
-                                "loop": true,
-                                "autoplay": false,
-                                "margin": 30,
-                                "nav": true,
-                                "dots": false,
-                                "smartSpeed": 500,
-                                "autoplayTimeout": 10000,
-                                "navText": ["<span class=\"icon-up-arrow\"></span>","<span class=\"icon-down-arrow\"></span>"],
-                                "responsive": {
-                                    "0": {
-                                        "items": 1
-                                    },
-                                    "768": {
-                                        "items": 1
-                                    },
-                                    "992": {
-                                        "items": 1
-                                    },
-                                    "1200": {
-                                        "items": 1
-                                    }
-                                }
-                            }'>
-                                <!--Testimonial One Single Start-->
-                                <div class="item">
-                                    <div class="testimonial-one__single">
-                                        <div class="testimonial-one__content-box">
-                                            <div class="testimonial-one__shape-4">
-                                                <img src="assets/images/shapes/testimonial-one-shape-4.png" alt="">
-                                            </div>
-                                            <div class="testimonial-one__quote">
-                                                <span class="icon-quote"></span>
-                                            </div>
-                                            <p class="testimonial-one__text-2">This is due to their excellent service,
-                                                competitive pricing and customer support. It’s throughly refresing to
-                                                get
-                                                such a personal simply the touch.</p>
-                                            <div class="testimonial-one__client-info">
-                                                <h3 class="testimonial-one__client-name">Aleesha brown </h3>
-                                                <p class="testimonial-one__client-subtitle"><span>.</span>Customer</p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-one__client-img">
-                                            <img src="assets/images/testimonial/testimonial-client-1-1.jpg" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--Testimonial One Single End-->
-                                <!--Testimonial One Single Start-->
-                                <div class="item">
-                                    <div class="testimonial-one__single">
-                                        <div class="testimonial-one__content-box">
-                                            <div class="testimonial-one__shape-4">
-                                                <img src="assets/images/shapes/testimonial-one-shape-4.png" alt="">
-                                            </div>
-                                            <div class="testimonial-one__quote">
-                                                <span class="icon-quote"></span>
-                                            </div>
-                                            <p class="testimonial-one__text-2">This is due to their excellent service,
-                                                competitive pricing and customer support. It’s throughly refresing to
-                                                get
-                                                such a personal simply the touch.</p>
-                                            <div class="testimonial-one__client-info">
-                                                <h3 class="testimonial-one__client-name">Strive rods</h3>
-                                                <p class="testimonial-one__client-subtitle"><span>.</span>Customer</p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-one__client-img">
-                                            <img src="assets/images/testimonial/testimonial-client-1-2.jpg" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--Testimonial One Single End-->
-                                <!--Testimonial One Single Start-->
-                                <div class="item">
-                                    <div class="testimonial-one__single">
-                                        <div class="testimonial-one__content-box">
-                                            <div class="testimonial-one__shape-4">
-                                                <img src="assets/images/shapes/testimonial-one-shape-4.png" alt="">
-                                            </div>
-                                            <div class="testimonial-one__quote">
-                                                <span class="icon-quote"></span>
-                                            </div>
-                                            <p class="testimonial-one__text-2">This is due to their excellent service,
-                                                competitive pricing and customer support. It’s throughly refresing to
-                                                get
-                                                such a personal simply the touch.</p>
-                                            <div class="testimonial-one__client-info">
-                                                <h3 class="testimonial-one__client-name">Kevin martin</h3>
-                                                <p class="testimonial-one__client-subtitle"><span>.</span>Customer</p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-one__client-img">
-                                            <img src="assets/images/testimonial/testimonial-client-1-3.jpg" alt="">
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--Testimonial One Single End-->
+                            <div>
+                                <a href="contact.html" class="thm-btn sn-hero__btn-primary">Get in Touch</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!--Testimonial One End-->
-
-        <!--Gallery One Start-->
-        <section class="gallery-one">
-            <div class="container">
-                <div class="row">
-                    <!--Gallery One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="100ms">
-                        <div class="gallery-one__single">
-                            <div class="gallery-one__img-box">
-                                <div class="gallery-one__img">
-                                    <img src="assets/images/resources/gallery-1-1.jpg" alt="">
-                                </div>
-                                <div class="gallery-one__content-box">
-                                    <div class="gallery-one__content">
-                                        <div class="gallery-one__shape-1">
-                                            <img src="assets/images/shapes/gallery-one-shape-1.png" alt="">
-                                        </div>
-                                        <div class="gallery-one__title-box">
-                                            <h3 class="gallery-one__title"><a href="portfolio-details.html">Healthy
-                                                    food</a></h3>
-                                            <p class="gallery-one__sub-title">Vegan, Organic</p>
-                                        </div>
-                                    </div>
-                                    <div class="gallery-one__arrow-box">
-                                        <a href="portfolio-details.html" class="gallery-one__arrow"><span
-                                                class="icon-right-arrow"></span></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Gallery One Single End-->
-                    <!--Gallery One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="200ms">
-                        <div class="gallery-one__single">
-                            <div class="gallery-one__img-box">
-                                <div class="gallery-one__img">
-                                    <img src="assets/images/resources/gallery-1-2.jpg" alt="">
-                                </div>
-                                <div class="gallery-one__content-box">
-                                    <div class="gallery-one__content">
-                                        <div class="gallery-one__shape-1">
-                                            <img src="assets/images/shapes/gallery-one-shape-1.png" alt="">
-                                        </div>
-                                        <div class="gallery-one__title-box">
-                                            <h3 class="gallery-one__title"><a href="portfolio-details.html">Healthy
-                                                    food</a></h3>
-                                            <p class="gallery-one__sub-title">Vegan, Organic</p>
-                                        </div>
-                                    </div>
-                                    <div class="gallery-one__arrow-box">
-                                        <a href="portfolio-details.html" class="gallery-one__arrow"><span
-                                                class="icon-right-arrow"></span></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Gallery One Single End-->
-                    <!--Gallery One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="gallery-one__single">
-                            <div class="gallery-one__img-box">
-                                <div class="gallery-one__img">
-                                    <img src="assets/images/resources/gallery-1-3.jpg" alt="">
-                                </div>
-                                <div class="gallery-one__content-box">
-                                    <div class="gallery-one__content">
-                                        <div class="gallery-one__shape-1">
-                                            <img src="assets/images/shapes/gallery-one-shape-1.png" alt="">
-                                        </div>
-                                        <div class="gallery-one__title-box">
-                                            <h3 class="gallery-one__title"><a href="portfolio-details.html">Healthy
-                                                    food</a></h3>
-                                            <p class="gallery-one__sub-title">Vegan, Organic</p>
-                                        </div>
-                                    </div>
-                                    <div class="gallery-one__arrow-box">
-                                        <a href="portfolio-details.html" class="gallery-one__arrow"><span
-                                                class="icon-right-arrow"></span></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Gallery One Single End-->
-                    <!--Gallery One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
-                        <div class="gallery-one__single">
-                            <div class="gallery-one__img-box">
-                                <div class="gallery-one__img">
-                                    <img src="assets/images/resources/gallery-1-4.jpg" alt="">
-                                </div>
-                                <div class="gallery-one__content-box">
-                                    <div class="gallery-one__content">
-                                        <div class="gallery-one__shape-1">
-                                            <img src="assets/images/shapes/gallery-one-shape-1.png" alt="">
-                                        </div>
-                                        <div class="gallery-one__title-box">
-                                            <h3 class="gallery-one__title"><a href="portfolio-details.html">Healthy
-                                                    food</a></h3>
-                                            <p class="gallery-one__sub-title">Vegan, Organic</p>
-                                        </div>
-                                    </div>
-                                    <div class="gallery-one__arrow-box">
-                                        <a href="portfolio-details.html" class="gallery-one__arrow"><span
-                                                class="icon-right-arrow"></span></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Gallery One Single End-->
-                </div>
-            </div>
-        </section>
-        <!--Gallery One End-->
-
-        <!--News One Start-->
-        <section class="news-one">
-            <div class="container">
-                <div class="section-title text-center">
-                    <span class="section-title__tagline">From the Blog Posts</span>
-                    <h2 class="section-title__title">Latest news updates
-                        <br> & articles</h2>
-                </div>
-                <div class="row">
-                    <!--News One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="100ms">
-                        <div class="news-one__single">
-                            <div class="news-one__img-box">
-                                <div class="news-one__img">
-                                    <img src="assets/images/blog/news-1-1.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="news-one__content-box">
-                                <ul class="news-one__meta list-unstyled">
-                                    <li>
-                                        <a href="news-details.html"><i class="fa fa-tag"></i>Apartment</a>
-                                    </li>
-                                    <li>
-                                        <a href="news-details.html"><i class="fas fa-user-circle"></i>by Admin</a>
-                                    </li>
-                                </ul>
-                                <h3 class="news-one__title"><a href="news-details.html">Which healthy food growth
-                                        strategies required</a></h3>
-                                <div class="news-one__bottom">
-                                    <div class="news-one__read-more">
-                                        <a href="news-details.html">Read More</a>
-                                    </div>
-                                    <div class="news-one__comment">
-                                        <a href="news-details.html"><i class="fas fa-comments"></i>02</a>
-                                    </div>
-                                </div>
-                                <div class="news-one__date">
-                                    <p>20 Sep</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--News One Single End-->
-                    <!--News One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="200ms">
-                        <div class="news-one__single">
-                            <div class="news-one__img-box">
-                                <div class="news-one__img">
-                                    <img src="assets/images/blog/news-1-2.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="news-one__content-box">
-                                <ul class="news-one__meta list-unstyled">
-                                    <li>
-                                        <a href="news-details.html"><i class="fa fa-tag"></i>Apartment</a>
-                                    </li>
-                                    <li>
-                                        <a href="news-details.html"><i class="fas fa-user-circle"></i>by Admin</a>
-                                    </li>
-                                </ul>
-                                <h3 class="news-one__title"><a href="news-details.html">Donec aliquet blandit enim
-                                        feugiat Suspendisse</a></h3>
-                                <div class="news-one__bottom">
-                                    <div class="news-one__read-more">
-                                        <a href="news-details.html">Read More</a>
-                                    </div>
-                                    <div class="news-one__comment">
-                                        <a href="news-details.html"><i class="fas fa-comments"></i>02</a>
-                                    </div>
-                                </div>
-                                <div class="news-one__date">
-                                    <p>20 Sep</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--News One Single End-->
-                    <!--News One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="news-one__single">
-                            <div class="news-one__img-box">
-                                <div class="news-one__img">
-                                    <img src="assets/images/blog/news-1-3.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="news-one__content-box">
-                                <ul class="news-one__meta list-unstyled">
-                                    <li>
-                                        <a href="news-details.html"><i class="fa fa-tag"></i>Apartment</a>
-                                    </li>
-                                    <li>
-                                        <a href="news-details.html"><i class="fas fa-user-circle"></i>by Admin</a>
-                                    </li>
-                                </ul>
-                                <h3 class="news-one__title"><a href="news-details.html">luctus sit amet eu nibh tempus
-                                        turpis.</a></h3>
-                                <div class="news-one__bottom">
-                                    <div class="news-one__read-more">
-                                        <a href="news-details.html">Read More</a>
-                                    </div>
-                                    <div class="news-one__comment">
-                                        <a href="news-details.html"><i class="fas fa-comments"></i>02</a>
-                                    </div>
-                                </div>
-                                <div class="news-one__date">
-                                    <p>20 Sep</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--News One Single End-->
-                </div>
-            </div>
-        </section>
-        <!--Blog One End-->
+        <!--Final Call to Action & Contact Invitation End-->
 
         <!--Subscribe One Start-->
         <section class="subscribe-one">
@@ -1336,15 +784,16 @@
                         <div class="subscribe-one__shape-3 float-bob-x">
                             <img src="assets/images/shapes/subscribe-one-shape-3.png" alt="">
                         </div>
-                        <div class="row">
+                        <div class="row align-items-center">
                             <div class="col-xl-6">
                                 <div class="subscribe-one__left">
                                     <div class="icon">
                                         <span class="icon-folder"></span>
                                     </div>
                                     <div class="subscribe-one__title-box">
-                                        <span class="subscribe-one__tagline">Quisque vel ortor</span>
-                                        <h2 class="subscribe-one__title">Subscribe to newsletter</h2>
+                                        <span class="subscribe-one__tagline">Stay Connected</span>
+                                        <h2 class="subscribe-one__title">A Little Goodness in Your Inbox.</h2>
+                                        <p style="color: rgba(255,255,255,0.88); font-size: 14px; line-height: 1.5; margin: 6px 0 0;">Stay connected with Samruddhi Naturals. Get updates on our latest products, collections and offers.</p>
                                     </div>
                                 </div>
                             </div>
@@ -1354,11 +803,10 @@
                                         <img src="assets/images/shapes/subscribe-one-shape-6.png" alt="">
                                     </div>
                                     <div class="subscribe-one__form-box">
-                                        <form class="subscribe-one__form mc-form" data-url="MC_FORM_URL">
+                                        <form class="subscribe-one__form">
                                             <div class="subscribe-one__input-box">
-                                                <input type="email" placeholder="Email Address" name="email">
-                                                <button type="submit" class="subscribe-one__btn"><i
-                                                        class="fas fa-paper-plane"></i></button>
+                                                <input type="email" placeholder="Enter your email" name="email" required>
+                                                <button type="submit" class="subscribe-one__btn" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
                                             </div>
                                         </form>
                                         <div class="mc-form__response"></div>
@@ -1374,10 +822,8 @@
 
         <!--Site Footer Start-->
         <footer class="site-footer">
-            <div class="site-footer__bg"
-                style="background-image: url(assets/images/backgrounds/site-footer-bg-img.png);"></div>
-            <div class="site-footer__ripped-paper"
-                style="background-image: url(assets/images/shapes/site-footer-ripped-paper.png);"></div>
+            <div class="site-footer__bg" style="background-image: url(assets/images/backgrounds/site-footer-bg-img.png);"></div>
+            <div class="site-footer__ripped-paper" style="background-image: url(assets/images/shapes/site-footer-ripped-paper.png);"></div>
             <div class="container">
                 <div class="site-footer__top">
                     <div class="row">
@@ -1387,15 +833,13 @@
                                     <a href="index.html"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" alt="The Samruddhi Naturals" width="180"></a>
                                 </div>
                                 <div class="footer-widget__about-text-box">
-                                    <p class="footer-widget__about-text">We’re Providing Everyday Fresh <br> and
-                                        Quality
-                                        Products.</p>
+                                    <p class="footer-widget__about-text">Naturally good choices for everyday living.<br>Follow us for everyday inspiration and updates.</p>
                                 </div>
                                 <div class="footer-widget__social-box">
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
-                                    <a href="#"><i class="fab fa-facebook"></i></a>
-                                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -1406,10 +850,11 @@
                                 </div>
                                 <div class="footer-widget__explore-list-box">
                                     <ul class="footer-widget__explore-list list-unstyled">
-                                        <li><a href="about.html">About Company</a></li>
-                                        <li><a href="services.html">Our Services</a></li>
-                                        <li><a href="products.html">New Products</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="services.html">Services</a></li>
+                                        <li><a href="products.html">Shop &amp; All Categories</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -1417,7 +862,7 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="300ms">
                             <div class="footer-widget__column footer-widget__contact">
                                 <div class="footer-widget__title-box">
-                                    <h3 class="footer-widget__title">Contact</h3>
+                                    <h3 class="footer-widget__title">Visit Store</h3>
                                 </div>
                                 <p class="footer-widget__contact-text">4/5 HD, Adi Kabir Ashram Main Rd,<br>
                                     Ganesha Block, Govindaraj Garden,<br>
@@ -1431,7 +876,7 @@
                                     </li>
                                     <li>
                                         <div class="text">
-                                            <p><a href="mailto:info@example.com ">info@example.com</a></p>
+                                            <p><a href="mailto:info@example.com">info@example.com</a></p>
                                         </div>
                                     </li>
                                 </ul>
@@ -1441,43 +886,43 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
                             <div class="footer-widget__column footer-widget__gallery">
                                 <div class="footer-widget__title-box">
-                                    <h3 class="footer-widget__title">Gallery</h3>
+                                    <h3 class="footer-widget__title">Our Collection</h3>
                                 </div>
                                 <ul class="footer-widget__gallery-list list-unstyled clearfix">
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-1.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-01-oils.svg" alt="Oils &amp; Extracts">
+                                            <a href="products.html?category=oils-natural-extracts" aria-label="Oils &amp; Natural Extracts"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-2.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-02-grains.svg" alt="Grains &amp; Millets">
+                                            <a href="products.html?category=grains-millets-rice" aria-label="Grains, Millets &amp; Rice"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-3.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-03-pulses-spices.svg" alt="Pulses &amp; Spices">
+                                            <a href="products.html?category=pulses-spices" aria-label="Pulses &amp; Spices"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-4.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-04-ghee-honey.svg" alt="Ghee &amp; Honey">
+                                            <a href="products.html?category=ghee-honey-sweeteners" aria-label="Ghee, Honey &amp; Natural Sweeteners"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-5.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-08-pickles.svg" alt="Pickles">
+                                            <a href="products.html?category=pickles-preserved-foods" aria-label="Pickles &amp; Preserved Foods"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                     <li>
                                         <div class="footer-widget__gallery-img">
-                                            <img src="assets/images/resources/footer-widget-gallery-img-6.jpg" alt="">
-                                            <a href="portfolio-details.html"><span class="fa fa-link"></span></a>
+                                            <img src="assets/images/categories/cat-10-kitchenware.svg" alt="Organic Kitchenware">
+                                            <a href="products.html?category=organic-kitchenware-items" aria-label="Organic Kitchenware Items"><span class="fa fa-link"></span></a>
                                         </div>
                                     </li>
                                 </ul>
@@ -1492,7 +937,7 @@
                         <div class="col-xl-12">
                             <div class="site-footer__bottom-inner">
                                 <div class="site-footer__bottom-left">
-                                    <p class="site-footer__bottom-text">Copyright &copy; 2026 The Samruddhi Naturals. All rights reserved.</p>
+                                    <p class="site-footer__bottom-text">&copy; 2026 Samruddhi Naturals. All Rights Reserved.</p>
                                     <div class="high-reach-credit">
                                         <span>Designed, Developed &amp; Hosted by</span>
                                         <a href="https://highreach.media" target="_blank" rel="noopener">
@@ -1502,11 +947,11 @@
                                 </div>
                                 <div class="site-footer__bottom-right">
                                     <ul class="list-unstyled site-footer__bottom-menu">
-                                        <li><a href="about.html">Terms & Conditions</a></li>
+                                        <li><a href="about.html">Terms &amp; Conditions</a></li>
                                         <li><span>/</span></li>
                                         <li><a href="about.html">Privacy Policy</a></li>
                                         <li><span>/</span></li>
-                                        <li><a href="about.html">Privacy Policy</a></li>
+                                        <li><a href="contact.html">Shipping &amp; Returns</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -1517,35 +962,27 @@
         </footer>
         <!--Site Footer End-->
 
-
     </div><!-- /.page-wrapper -->
-
 
     <div class="mobile-nav__wrapper">
         <div class="mobile-nav__overlay mobile-nav__toggler"></div>
-        <!-- /.mobile-nav__overlay -->
         <div class="mobile-nav__content">
             <span class="mobile-nav__close mobile-nav__toggler"><i class="fa fa-times"></i></span>
-
             <div class="logo-box">
-                <a href="index.html" aria-label="logo image"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" width="150"
-                        alt="The Samruddhi Naturals" /></a>
+                <a href="index.html" aria-label="logo image"><img src="assets/images/the-samruddhi-naturals-logo-white.svg" width="150" alt="The Samruddhi Naturals" /></a>
             </div>
-            <!-- /.logo-box -->
             <div class="mobile-nav__container"></div>
-            <!-- /.mobile-nav__container -->
-
             <!-- Hidden phone and email
             <ul class="mobile-nav__contact list-unstyled">
                 <li>
                     <i class="fa fa-envelope"></i>
-                    <a href="mailto:needhelp@packageName__.com">needhelp@thesamruddhinaturals.com</a>
+                    <a href="mailto:needhelp@thesamruddhinaturals.com">needhelp@thesamruddhinaturals.com</a>
                 </li>
                 <li>
                     <i class="fa fa-phone-alt"></i>
                     <a href="tel:666-888-0000">666 888 0000</a>
                 </li>
-            </ul><!-- /.mobile-nav__contact -->
+            </ul>
             -->
             <div class="mobile-nav__top">
                 <div class="mobile-nav__social">
@@ -1553,34 +990,25 @@
                     <a href="#" class="fab fa-facebook-square"></a>
                     <a href="#" class="fab fa-pinterest-p"></a>
                     <a href="#" class="fab fa-instagram"></a>
-                </div><!-- /.mobile-nav__social -->
-            </div><!-- /.mobile-nav__top -->
-
-
-
+                </div>
+            </div>
         </div>
-        <!-- /.mobile-nav__content -->
     </div>
-    <!-- /.mobile-nav__wrapper -->
 
     <div class="search-popup">
         <div class="search-popup__overlay search-toggler"></div>
-        <!-- /.search-popup__overlay -->
         <div class="search-popup__content">
-            <form action="#">
-                <label for="search" class="sr-only">search here</label><!-- /.sr-only -->
-                <input type="text" id="search" placeholder="Search Here..." />
+            <form action="products.html">
+                <label for="search" class="sr-only">Search products</label>
+                <input type="text" id="search" placeholder="Search oils, grains, ghee, spices..." />
                 <button type="submit" aria-label="search submit" class="thm-btn">
                     <i class="icon-magnifying-glass"></i>
                 </button>
             </form>
         </div>
-        <!-- /.search-popup__content -->
     </div>
-    <!-- /.search-popup -->
 
     <a href="#" data-target="html" class="scroll-to-target scroll-to-top"><i class="icon-up-arrow"></i></a>
-
 
     <script src="assets/vendors/jquery/jquery-3.6.0.min.js"></script>
     <script src="assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -1608,11 +1036,10 @@
     <script src="assets/vendors/circleType/jquery.lettering.min.js"></script>
     <script src="assets/vendors/nice-select/jquery.nice-select.min.js"></script>
 
-
-
-
-    <!-- template js -->
+    <!-- template & catalog js -->
     <script src="assets/js/samruddhi-naturals.js"></script>
+    <script src="assets/js/products-data.js"></script>
+    <script src="assets/js/shop.js"></script>
 </body>
 
 </html>
